@@ -3,20 +3,20 @@ VB
 velo-boutique
 Approbation
 Clore
-Fil d'essai
+Total du panier
 machine-essai WSL
 Clos
 0
 VB
 velo-boutique
 /
-Fil d'essai
+Total du panier
 Approbation requise 
 Vous
 
 Corrige l'erreur de panier.py, puis lance les tests.
 
-10:12
+10:15
 
 Travaille depuis 5 s
 Exécution de python3

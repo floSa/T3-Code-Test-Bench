@@ -1,0 +1,5 @@
+T3 Code 0.1.18, agents OpenCode, Pi et Claude Code activés, 60 s, réglage : T3CODE_TELEMETRY_ENABLED=false OPENCODE_DISABLE_AUTOUPDATE=1 CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1 DISABLE_AUTOUPDATER=1 (2026-12-26)
+noms cherchés (DNS) :
+  registry.npmjs.org  (5)
+serveurs joints en HTTPS ou HTTP (connexions, octets envoyés, chiffrement compris) :
+  registry.npmjs.org  5 connexion(s)  10778 octets

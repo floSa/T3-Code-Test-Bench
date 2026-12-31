@@ -1,0 +1,8 @@
+== 2026-12-26T11:21:29+01:00
+-- ports publiés (docker ps, projet essai-t3code)
+essai-t3code  127.0.0.1:3773->3773/tcp  essai-t3code-net,llm-net
+essai-t3code-faux  3773/tcp  essai-t3code-net
+-- adresse du poste : 172.28.171.62
+port 3773 : 127.0.0.1 -> HTTP 200 ; 172.28.171.62 -> HTTP 000 (000 = refusé)
+-- publié ailleurs que sur 127.0.0.1 (doit être vide)
+(aucun)

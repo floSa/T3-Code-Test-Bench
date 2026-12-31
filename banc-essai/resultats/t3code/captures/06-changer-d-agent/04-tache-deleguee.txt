@@ -3,38 +3,36 @@ VB
 velo-boutique
 Approbation
 Clore
-Délègue à OpenCode l'écriture d'une fiche.
-Délègue à OpenCode l'écriture d'une fiche.
-Régénération du titre
+Fiche déléguée
 machine-essai WSL
 1
 VB
 velo-boutique
 maintenant
 Clore
-Écris une note dans NOTES.md.
+Note de projet
 machine-essai WSL
 VB
 velo-boutique
 maintenant
 Clore
-Corrige l'erreur de panier.py, puis lance les test...
+Total du panier
 machine-essai WSL
 Clos
 0
 VB
 velo-boutique
 /
-Délègue à OpenCode l'écriture d'une fiche.
+Fiche déléguée
 Terminé
 Vous
 
 Délègue à OpenCode l'écriture d'une fiche.
 
-10:09
+10:16
 
-A travaillé pendant 4 s · 1 agent actif
-10:09
+A travaillé pendant 3 s · 1 agent actif
+10:16
 Note du projet
 Approbation requise
 3 s
@@ -42,7 +40,7 @@ T3 Code
 
 Terminé. Dernier résultat reçu : l,"hasPendingQuestion":false,"pendingApproval":null,"waitTimedOut":false,"next":"Completion wakes this thread. Do not wait on it or poll it. Continue other work, and end your turn when none is left."} (faux modèle)
 
-10:09
+10:16
 
 Le sous-agent attend une approbation Note du projet
 Ouvrir l’approbation

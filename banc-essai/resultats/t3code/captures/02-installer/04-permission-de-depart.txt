@@ -77,10 +77,10 @@ Choix proposés dans chaque menu de report, du plus proche au plus lointain. Un 
 
 Dans
 heure
-Dans 1 heure11:12
+Dans 1 heure11:14
 Dans
 heures
-Dans 3 heures13:12
+Dans 3 heures13:14
 Aujourd’hui
 à
 Ce soir18:00

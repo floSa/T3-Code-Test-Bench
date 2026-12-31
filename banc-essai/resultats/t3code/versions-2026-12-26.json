@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-26T11:21:29",
+  "composants": [
+    {
+      "depot": "pingdotgg/t3code",
+      "derniere_stable": "v0.1.18",
+      "publiee_le": "2026-12-26",
+      "utilisee": "v0.1.18",
+      "a_jour": true,
+      "raison": null
+    },
+    {
+      "depot": "nodejs/node",
+      "derniere_stable": "v26.15.1",
+      "publiee_le": "2026-12-17",
+      "utilisee": "v26.15.1",
+      "a_jour": true,
+      "raison": null
+    },
+    {
+      "depot": "microsoft/playwright-python",
+      "derniere_stable": "v1.66.1",
+      "publiee_le": "2026-12-18",
+      "utilisee": "v1.65.1",
+      "a_jour": false,
+      "raison": null
+    }
+  ]
+}

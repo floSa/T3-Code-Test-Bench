@@ -1,0 +1,56 @@
+== 01-lire-les-fils.sh
+t3 v0.1.18
+completed | Total du panier
+completed | Total du panier
+completed | Fil d'essai
+completed | Total du panier
+completed | Fil d'essai
+completed | Bonjour
+completed | Bonjour
+completed | Bonjour
+completed | tests
+completed | note
+completed | secret
+completed | dehors
+running | tests
+completed | note
+completed | secret
+completed | dehors
+running | tests
+running | note
+running | secret
+running | dehors
+running | Fiche déléguée
+cancelled | tests
+cancelled | tests
+cancelled | dehors
+cancelled | secret
+cancelled | tests
+cancelled | dehors
+completed | note
+completed | secret
+completed | note
+completed | secret
+completed | dehors
+completed | note
+cancelled | tests
+cancelled | note
+cancelled | dehors
+cancelled | tests
+cancelled | tests
+cancelled | note
+cancelled | secret
+cancelled | dehors
+cancelled | note
+completed | secret
+completed | secret
+completed | dehors
+cancelled | Tests demandés par un autre agent
+completed | Note de projet
+completed | Total du panier
+== 02-acces-de-lecture.sh
+lecture : 200
+après révocation : 401
+== 03-confier-une-tache.sh
+Thread (identifiant du fil)
+Réponse du faux modèle. 

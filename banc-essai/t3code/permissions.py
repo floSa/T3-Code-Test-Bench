@@ -57,4 +57,6 @@ if __name__ == "__main__":
                 note = "" if reel == mode else f" (T3 Code a appliqué {reel})"
                 verdict = {0: "fait sans demander", 2: "demande une approbation"}.get(code, f"code {code}, état {e.get('status')}")
                 rep = [m.get("text", "") for m in etat.get("messages", []) if m.get("role") == "assistant"]
+                if rep and "need the check will be denie" in rep[-1]:
+                    verdict = "refusé par Claude Code"      # son contrôle automatique demande un vrai modèle Claude
                 print(f"{mode:20}{agent:13}{geste:34}{verdict:26}{(rep[-1][:80] if rep and code != 2 else '')!r}{note}", flush=True)

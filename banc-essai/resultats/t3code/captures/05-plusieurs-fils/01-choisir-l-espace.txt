@@ -3,7 +3,7 @@ VB
 velo-boutique
 maintenant
 Clore
-Fil d'essai
+Total du panier
 machine-essai WSL
 Clos
 0

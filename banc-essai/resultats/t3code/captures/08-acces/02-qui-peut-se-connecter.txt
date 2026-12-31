@@ -9,21 +9,19 @@ VB
 velo-boutique
 Approbation
 Clore
-Délègue à OpenCode l'écriture d'une fiche.
-Délègue à OpenCode l'écriture d'une fiche.
-Régénération du titre
+Fiche déléguée
 machine-essai WSL
 VB
 velo-boutique
 maintenant
 Clore
-Écris une note dans NOTES.md.
+Note de projet
 machine-essai WSL
 VB
 velo-boutique
 1 min
 Clore
-Corrige l'erreur de panier.py, puis lance les test...
+Total du panier
 machine-essai WSL
 Clos
 0

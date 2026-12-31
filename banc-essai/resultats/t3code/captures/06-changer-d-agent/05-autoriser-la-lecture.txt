@@ -1,0 +1,72 @@
+Code
+VB
+velo-boutique
+Approbation
+Clore
+Fiche déléguée
+machine-essai WSL
+VB
+velo-boutique
+maintenant
+Clore
+Note de projet
+machine-essai WSL
+VB
+velo-boutique
+1 min
+Clore
+Total du panier
+machine-essai WSL
+Clos
+0
+VB
+velo-boutique
+/
+Nouveau fil
+Que devons-nous construire dans
+velo-boutique
+ ?
+
+ou commencer sans projet
+
+
+
+
+Demandez ce que vous voulez. @ fichiers, $ skills, / commandes
+chat local
+Default
+Checkout actuel
+main
+Supervisé
+machine-essai WSL
+Checkout actuel
+Ouvrir dans l’éditeur
+Ajouter un script de projet
+main
+Modifications
+Locales
++1
+-1
+Afficher ou masquer la barre latérale
+Utilisation
+/
+Tous les environnements
+/
+Tous les fournisseurs
+Coût
+Tokens
+Limites
+Afficher l’utilisation des agents ?
+
+T3 Code lit ces données pour chaque agent, sur tout le système. Choisissez les agents à autoriser.
+
+Claude
+Historique de sessions et connexion
+Codex
+Historique de sessions
+Pi
+Historique de sessions
+OpenCode
+Base de données d’utilisation et clé Go
+Ne pas autoriser
+Autoriser

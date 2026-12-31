@@ -1,0 +1,7 @@
+T3 Code 0.1.18, tout le parcours du manuel (3 agents, page ouverte, faux modèle), télémétrie coupée, recherche de mises à jour coupée après l'installation (2026-12-26)
+noms cherchés (DNS) :
+serveurs joints en HTTPS ou HTTP (connexions, octets envoyés, chiffrement compris) :
+  antigravity-cli-auto-updater-974169037036.us-central1.run.app  1 connexion(s)  656 octets
+  models.opencode.ai  1 connexion(s)  656 octets
+  raw.githubusercontent.com  1 connexion(s)  656 octets
+  registry.npmjs.org  5 connexion(s)  3608 octets

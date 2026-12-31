@@ -151,7 +151,6 @@ def utilisation(s):
     s.att(5)
     s.vis("Tokens").click()
     s.att(4)
-    pg.screenshot(path="/depot/donnees/exploration/fin.png")
 
 
 def premier(s):
@@ -196,8 +195,6 @@ def permissions(s):
     s.nouveau()
     s.vis("Supervisé").click()
     s.att()
-    print([(e.get_attribute("role"), e.get_attribute("aria-label")) for e in pg.locator("[role=radio],[role=menuitemradio],[role=tab]").filter(visible=True).all()])
-    pg.screenshot(path="/depot/donnees/exploration/fin.png")
     s.ecran("01-changer-de-mode", [(e, "") for e in pg.locator("[role=radio],[role=menuitemradio]").filter(visible=True).all()])
 
 
@@ -221,7 +218,6 @@ def fils(s):
     s.ecran("03-changements-du-fil", [(s.vis("Portée du diff : Modifications", role="button"), ""), (pg.get_by_text("NOTES.md", exact=True).filter(visible=True).last, "")])
     s.aller("/settings/worktrees")
     s.att(2)
-    pg.screenshot(path="/depot/donnees/exploration/fin.png")
 
 
 def agents(s):
@@ -253,7 +249,6 @@ def agents(s):
     s.ecran("04-tache-deleguee", [(s.vis("Note du projet"), ""), (pg.get_by_text(re.compile("^Approbation requise par")).first, ""), (s.approuver(), ""), (s.vis(re.compile("^Lignée")), "")])
     s.approuver().click()
     s.att(8)
-    pg.screenshot(path="/depot/donnees/exploration/fin.png")
 
 
 def acces(s):
@@ -296,7 +291,6 @@ def acces(s):
     s.ecran("02-qui-peut-se-connecter", [(s.vis("Utiliser dans une autre app (MCP)"), ""), (s.vis("Déconnecter les autres clients"), ""), (s.vis("Créer un lien"), ""), (s.vis("Agent en lecture seule"), ""), (s.vis("Accès réseau"), "")])
     s.vis("Déconnecter les autres clients").click()
     s.att(1.5)
-    pg.screenshot(path="/depot/donnees/exploration/fin.png")
     conf = pg.get_by_role("alertdialog").get_by_role("button").last
     if conf.count():
         conf.click()
