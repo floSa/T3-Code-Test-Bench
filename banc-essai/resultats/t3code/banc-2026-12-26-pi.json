@@ -1,0 +1,18 @@
+{
+ "agent": "Pi",
+ "modele": "chat (local)",
+ "essais": [
+  {
+   "tache": "corriger",
+   "essai": 1,
+   "reussi": false,
+   "etat": "terminé",
+   "approbations": [],
+   "fichiers_changes": [],
+   "erreur": "AssertionError",
+   "reponse": "VB\nvelo-boutique\n/\nCorrige l'erreur de panier.py, puis lance les test...\n400: {\"message\":\"litellm.ContextWindowExceededError: litellm.BadRequestError: ContextWindowExceededError: Hosted_vllmException - request (21715 tokens) exceeds the available context size (16384 tokens), try increasing it\\nmodel=chat. context_window_fallbacks=None. fallbacks=None.\\n\\nSet 'context_window_fallback' - https://docs.litellm.ai/docs/routing model group 'chat' failed with the error above. No fallback was attempted.\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"400\",\"provider_specific_fields\":{\"n_prompt_tokens\":21715,\"n_ctx\":16384}}\nAfficher l’erreur complète\nÉchec\nVous\n\nCorrige l'erreur de panier.py, puis lance les tests.\n\n\n\nProvider error\n\n\n400: {\"message\":\"litellm.ContextWindowExceededError: litellm.BadRequestError: ContextWindowExceededError: Hosted_vllmException - request (21715 tokens) exceeds the available context size (16384 tokens), try increasing it\\nmodel=chat. context_window_fallbacks=None. fallbacks=None.\\n\\nSet 'context_window_fallback' - https://docs.litellm.ai/docs/routing model group 'chat' failed with the error above. No fallback was attempted.\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"400\",\"provider_specific_fields\":{\"n_prompt_tokens\":21715,\"n_ctx\":16384}}\n\n\n\n\nDemandez ce que vous voulez. @ fichiers, $ skills, / commandes\nchat local\nmachine-essai WSL\nCheckout local\nOuvrir dans l’éditeur\nAjouter un script de projet\nmain\nModifications\nLocales\n+1\n-0",
+   "contenu": {}
+  }
+ ],
+ "durees": "non publiées : carte graphique partagée avec d'autres mesures"
+}

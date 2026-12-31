@@ -13,6 +13,8 @@ C'est la partie que l'application d'un seul fabricant ne propose pas. Deux geste
 | Changer d'agent | le même fil continue avec un autre agent |
 | Déléguer | l'agent reste le même, mais il confie une tâche à un second agent, dans un fil enfant |
 
+> **Condition.** Pi reçoit de T3 Code une consigne d'environ 22 000 jetons. Les étapes 1 à 4 demandent donc un modèle d'au moins 32 000 jetons de contexte. Avec les 16 384 jetons déclarés par ce dépôt, Pi est refusé. Pour un modèle plus grand, corriger ce nombre dans `service/opencode.json` et `service/pi-models.json`, puis relancer `service/installer.sh`. Les captures viennent du faux modèle.
+
 ## Passer le fil à un autre agent
 
 **Étape 1. Choisir le nouvel agent**

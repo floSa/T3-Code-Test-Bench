@@ -13,7 +13,7 @@
 | | Application Claude | T3 Code | Terminal |
 |---|---|---|---|
 | Agents | Claude seulement | une dizaine de marques, dont Claude Code | tous, un par fenêtre |
-| Modèle local | non prévu | oui, à travers OpenCode ou Pi ; MODELE_LOCAL | oui, à travers OpenCode ou Pi |
+| Modèle local | non prévu | oui, à travers OpenCode ; Pi demande plus de 16 384 jetons de contexte | oui, à travers OpenCode ou Pi |
 | Plusieurs tâches à la fois | oui | oui | oui, à organiser soi-même |
 | Copie du projet par tâche (git worktree) | oui, à activer | oui, à activer | à la main |
 | Relire et commenter les changements | oui | oui | avec un autre outil |
@@ -69,10 +69,10 @@ L'adresse n'est accessible que depuis la machine. Suite : [chapitre 02](document
 |---|---|
 | Ce qui sort sur le réseau, réglages d'origine | télémétrie vers `ingest.t3.codes`, et `raw.githubusercontent.com` |
 | Après les réglages du manuel, au repos | rien |
-| Accès sans droit | refusé, 11 vérifications sur 11 |
+| Accès avec et sans droit | 11 vérifications conformes sur 11 : ce qui doit être refusé l'est |
 | « Supervisé » protège-t-il les fichiers ? | pas la lecture : Pi lit hors du projet et le fichier `.env` sans demander |
-| Coupure en plein travail | les fils des trois agents repartent seuls |
-| Modèle local | MODELE_LOCAL_RESULTAT |
-| Mémoire, disque | 310 à 530 Mo au repos ; 519 Mo sur disque |
+| Coupure en plein travail | les fils des trois agents repartent seuls ; la réponse coupée est perdue, une approbation en attente est annulée |
+| Modèle local | par OpenCode : 16 tâches réussies sur 20 avec un modèle de 4 milliards de paramètres ; par Pi : impossible avec 16 384 jetons de contexte |
+| Mémoire, disque | 310 à 530 Mo de mémoire au repos ; sur disque, environ 3 Go en cage, 519 Mo en installation directe |
 
 Détail : [annexe A1](documentations/annexes/A1-evaluation.md). Bilan : [rapport](documentations/rapport.md). Versions : [fiche technique](documentations/fiche-technique.md). Rejouer : [banc d'essai](banc-essai/README.md).

@@ -1,0 +1,52 @@
+Code
+Clos
+0
+VB
+velo-boutique
+/
+Corrige l'erreur de panier.py, puis lance les test...
+Vous
+
+Corrige l'erreur de panier.py, puis lance les tests.
+
+12:02
+
+A travaillé pendant 1 min 10 s
+12:02
+T3 Code
+
+✅ Corrections effectuées dans panier.py :
+
+Fonction total : Ajout de la multiplication par la quantité (a["prix"] * a["quantite"]) pour calculer le montant total correct (20×2 + 5×3 = 55).
+
+Fonction remise : Ajout d'explications sur les types (float) pour garantir un résultat numérique précis.
+
+Les tests passent maintenant :
+
+text
+..  
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
+
+
+12:03
+
+
+
+
+Demandez ce que vous voulez. @ fichiers, $ skills, / commandes
+chat local
+default
+Diff
+panier.py
+Modifications
+vs
+Automatique
++2
+-2
++2
+-2
+Afficher ou masquer la barre latérale
+Barre latérale masquée

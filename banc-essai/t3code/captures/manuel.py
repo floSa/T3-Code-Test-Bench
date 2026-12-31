@@ -278,7 +278,7 @@ def acces(s):
         print(nom, "droits :", c.droits)
     lit, agit = clients["Lecture seule"], clients["Supervisé"]
     proj = lit.outil("t3_project_list")[1]["result"]["structuredContent"]["projects"][0]["id"]
-    print("lecture seule, liste des projets : reçue")
+    print("lecture seule, liste des projets : reçue ; outils visibles :", len(lit.appel("tools/list")[1]["result"]["tools"]))
     a = dict(projectId=proj, title="Tests demandés par un autre agent", message="Lance les tests.", modelSelection={"instanceId": "opencode", "model": "local/chat"},
              workspaceStrategy={"type": "root"})
     dire = lambda r: r[1]["result"]["content"][0]["text"][:230]
@@ -322,12 +322,31 @@ def local(s):
     s.dire("Corrige l'erreur de panier.py, puis lance les tests.")
     s.att(4)
     print("approbations :", len(attendre(s)[0]))
-    pg.get_by_role("button", name=re.compile("^Modifications")).filter(visible=True).first.click()
+    relire_local(s)
+
+
+def relire_local(s):
+    """Rouvre le dernier fil et relit son changement. La durée est masquée : carte graphique partagée le jour de l'essai."""
+    pg = s.pg
+    s.nouveau()
+    if not pg.get_by_text("Rechercher", exact=True).filter(visible=True).count():  # liste de gauche repliée par un passage précédent
+        pg.keyboard.press("Control+b")
+        s.att()
+    pg.get_by_text(re.compile("^Corrige l'erreur de panier")).filter(visible=True).first.click()
+    s.att(2)
+    onglet = pg.get_by_text("Diff", exact=True).filter(visible=True)
+    (onglet if onglet.count() else pg.get_by_role("button", name=re.compile("^Modifications")).filter(visible=True)).first.click()
     s.att(3)
-    s.ecran("03-reponse-du-modele-local", [(s.vis(re.compile("^A travaillé pendant"), exact=False), ""), (pg.locator("p").filter(visible=True).last, "")])
+    pg.keyboard.press("Control+b")
+    s.att()
+    pg.mouse.click(917, 108)  # flèche devant panier.py, premier et seul fichier changé
+    s.att(2)
+    s.ecran("03-reponse-du-modele-local", [(pg.get_by_role("listitem").filter(has_text="total").filter(visible=True).first, ""), (pg.get_by_role("listitem").filter(has_text="remise").filter(visible=True).first, ""),
+                                           ((905, 329, 530, 58), "")],
+            masques=[pg.get_by_text(re.compile("^A travaillé pendant")).filter(visible=True).first])
 
 
-PARTIES = {"fournisseurs": ("07-modele-local", fournisseurs), "local": ("07-modele-local", local), "installer": ("02-installer", installer), "reseau": ("02-installer", reseau), "utilisation": ("06-changer-d-agent", utilisation), "premier": ("03-premier-fil", premier), "permissions": ("04-permissions", permissions),
+PARTIES = {"fournisseurs": ("07-modele-local", fournisseurs), "local": ("07-modele-local", local), "relire_local": ("07-modele-local", relire_local), "installer": ("02-installer", installer), "reseau": ("02-installer", reseau), "utilisation": ("06-changer-d-agent", utilisation), "premier": ("03-premier-fil", premier), "permissions": ("04-permissions", permissions),
            "fils": ("05-plusieurs-fils", fils), "agents": ("06-changer-d-agent", agents), "acces": ("08-acces", acces)}
 
 if __name__ == "__main__":

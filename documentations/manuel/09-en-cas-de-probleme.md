@@ -22,7 +22,7 @@
 | « Non installé » dans « Fournisseurs » | programme de l'agent introuvable | installer l'agent, ou donner son chemin à la ligne « Commande » |
 | « Non connecté » pour Claude | connexion absente ou expirée | dans un terminal : `claude auth login` |
 | Claude Code connecté au terminal, mais pas dans T3 Code | T3 Code lancé depuis l'application Claude : il peut hériter de ses variables internes | le lancer depuis un terminal ordinaire ; `service/avec-claude.sh` retire ces variables |
-| « Prompt is too long » dès le premier message | modèle local avec une mémoire trop petite pour cet agent | prendre OpenCode, ou un modèle avec plus de contexte (chapitre 07) |
+| « the prompt exceeds the model's context window » dès le premier message | modèle local avec une mémoire trop petite pour cet agent | prendre OpenCode, ou un modèle avec plus de contexte (chapitre 07) |
 | Des modèles gratuits en ligne apparaissent dans OpenCode | c'est son réglage d'origine | dans la cage, la configuration ne permet que le modèle local |
 | « Could not rename the worktree branch » | nom non généré par le modèle des titres, ou refusé par git ; le détail suit le message | sans gravité : la branche garde un nom technique |
 

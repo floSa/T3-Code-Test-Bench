@@ -1,54 +1,38 @@
 # Rapport de mission : T3 Code
 
-> Bilan de fin de mission. Chaque ligne renvoie à un fichier du dépôt ou à une sortie de commande.
+Bilan du 26 décembre 2026, version 0.1.18.
 
-## Ce qui est installé
+## Réponse
 
-| Composant | Version | Image et empreinte |
-|---|---|---|
+Une personne qui n'utilise que Claude, sur ordinateur et téléphone, **n'a pas besoin de T3 Code**. L'outil devient utile avec plusieurs marques d'agents, ou un agent sur modèle local à côté de Claude. Tableau comparatif : [README](../README.md#faut-il-lutiliser-).
 
-## Où ouvrir la solution
+## Résultats
 
-Adresse : `http://127.0.0.1:3773`. Identifiants : `donnees/IDENTIFIANTS-LOCAUX.txt` (fichier local, ignoré par git).
+1. Modèle local : OpenCode dans T3 Code fonctionne, 16 tâches réussies sur 20 avec un modèle de 4 milliards de paramètres. Pi est refusé avec 16 384 jetons de contexte.
+2. Réseau : télémétrie active au départ. Une fois les réglages du manuel faits, la cage n'a contacté aucun serveur pendant une minute au repos.
+3. Permissions : « Accès complet » au départ. « Supervisé » ne protège pas la lecture avec Pi, ni le fichier `.env` avec Claude Code.
+4. Accès : 11 vérifications sur 11. Une adresse d'appairage ne sert qu'une fois.
+5. Coupure : les fils des trois agents repartent seuls, sauf si une approbation était en attente.
+6. Installation directe : 519 Mo, retrait complet, réglages de Claude Code inchangés après un démarrage sans fil.
 
-## Manuels écrits
+## Ce qui n'a pas été essayé
 
-Voir [documentations/README.md](README.md).
+Un vrai échange avec Claude dans T3 Code (connexion de la machine expirée), le téléphone et T3 Connect, « Accès complet », les agents avec compte, la mise à jour. Aucune durée n'est publiée pour le modèle local. Liste complète : [annexe A6](annexes/A6-rapport-d-essais.md#non-testé).
 
-## Résultats du banc en cinq lignes
+## Contrôles
 
-1.
-2.
-3.
-4.
-5.
+| Contrôle | Résultat |
+|---|---|
+| `verifier_docs.py` | 0 point |
+| relecture par un lecteur neuf | 20 remarques, puis 7 ; toutes traitées |
+| contrôle des faits par un second relecteur | 18 points, traités |
+| secrets et données personnelles dans les fichiers suivis par git | aucun |
 
-## Ce qui a été vérifié, ce qui ne l'a pas été
-
-| Élément | Statut | Preuve ou raison |
-|---|---|---|
-
-## Incidents rencontrés
-
-| Incident | Cause | Remède | Chapitre ou annexe |
-|---|---|---|---|
-
-## Décisions en attente
-
-| N° | Décision | Option prudente retenue |
-|---|---|---|
-
-## Ressources occupées
-
-Disque, RAM et VRAM mesurés (valeurs et fichiers de résultat).
-
-## Tout arrêter, tout supprimer
+## Retirer les deux installations
 
 ```bash
-service/arreter.sh
 banc-essai/communs/nettoyer.sh
+service/avec-claude.sh desinstaller
 ```
 
-## Proposition pour la suite
-
-(Solution ou approfondissement à traiter ensuite, et pourquoi.)
+Restent l'image Docker `essai-t3code:0.1.18`, les téléchargements et les sauvegardes, dans `donnees/`. Les sauvegardes contiennent des accès : les supprimer à la main.

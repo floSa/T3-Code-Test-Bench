@@ -1,0 +1,6 @@
+Claude Code 2.1.352 dans T3 Code, modèle déclaré à 16 384 jetons (2026-12-26)
+Thread (fil)
+Thread (fil) stopped with status failed: Claude stopped: the prompt exceeds the model's context window. Run /compact or start a new thread.
+même demande, 200 000 jetons déclarés
+Thread (fil)
+Réponse du faux modèle. 

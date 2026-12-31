@@ -1,0 +1,2 @@
+Pi seul, sans T3 Code, même modèle local, outils de lecture seulement (2026-12-26)
+La fonction `total()` somme **les prix des articles** sans multiplier par leurs quantités, alors qu'elle devrait calculer **la somme de (prix × quantité)** pour chaque article du panier. L'erreur est que la liste compréhensible ne fait référence qu'à `a["prix"]` au lieu de `a["prix"] * a["quantité"]`.

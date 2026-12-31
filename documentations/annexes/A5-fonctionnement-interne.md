@@ -65,7 +65,7 @@ Le parcours du manuel contacte encore quatre sites. Une partie vient de la reche
 | Pi seul, sans T3 Code | 4 | 5 400 | 1 400 | oui |
 | OpenCode dans T3 Code | 12 | 29 100 | 7 300 | oui, avec peu de marge |
 | Claude Code dans T3 Code | 16 | 68 500 | 17 100 | non |
-| Pi dans T3 Code | 91 | 78 100 | 19 500 | voir [A1](A1-evaluation.md) |
+| Pi dans T3 Code | 91 | 78 100 | 19 500 | non : refusé, 21 715 jetons comptés par le serveur |
 
 T3 Code donne ses propres outils aux agents ; Pi les reçoit tous d'un coup (91 au total). C'est ce qui alourdit la demande.
 
@@ -76,7 +76,7 @@ T3 Code donne ses propres outils aux agents ; Pi les reçoit tous d'un coup (91 
 | Signe | Cause | Remède |
 |---|---|---|
 | Trafic inattendu | recherche de mises à jour active | « Maintenance », chapitre 02, étape 10 |
-| « Prompt is too long » | consigne plus grande que la mémoire du modèle | autre agent, ou modèle avec plus de contexte |
+| « the prompt exceeds the model's context window » | consigne plus grande que la mémoire du modèle | autre agent, ou modèle avec plus de contexte |
 
 ## Sources
 

@@ -30,7 +30,7 @@
 | Un petit modèle local | carte graphique de 16 Go ; résultats dans [A1](A1-evaluation.md) | [Vérifié] |
 | Un modèle local avec 64 000 jetons de contexte ou plus | davantage de mémoire graphique | [À tester] |
 
-[Estimation] Pour un usage par OpenCode ou Pi dans T3 Code, viser au moins 32 000 jetons de contexte. La consigne et les outils en occupent déjà 7 000 à 20 000.
+[Estimation] Pour un usage par OpenCode ou Pi dans T3 Code, viser au moins 32 000 jetons de contexte. La consigne et les outils en occupent déjà 7 000 (OpenCode) à 22 000 (Pi).
 
 ## Dépannage
 

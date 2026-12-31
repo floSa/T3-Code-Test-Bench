@@ -2,7 +2,7 @@ choix présélectionné après le code : Approuver Auto
 Agent en lecture seule droits : orchestration:read
 choix présélectionné après le code : Approuver Auto
 Agent supervisé droits : orchestration:read orchestration:operate
-lecture seule, liste des projets : reçue
+lecture seule, liste des projets : reçue ; outils visibles : 68
 lecture seule, lancer un fil : {"_tag":"OrchestratorMcpFailure","code":"capability_denied","message":"This tool changes the environment, and this MCP client was approved for read-only access."}
 supervisé, lancer un fil en accès complet : {"_tag":"OrchestratorMcpFailure","code":"runtime_mode_escalation_denied","message":"Child runtime mode full-access is broader than parent mode approval-required."}
 supervisé, lancer un fil supervisé : état preparing

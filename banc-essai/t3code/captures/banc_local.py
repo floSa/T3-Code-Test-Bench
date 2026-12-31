@@ -14,7 +14,7 @@ import time
 from manuel import *
 
 PROJET = ICI / "projets/velo-boutique"
-PERMIS = re.compile(r"^(cd [\w/.-]+$|echo\b|sed -n|pwd|true|python3? -m (unittest|pytest)|python3? -c|python3? [\w/.]+\.py|ls|cat|grep|rg|head|tail|wc|find|git (status|diff|log|show)\b)")
+PERMIS = re.compile(r"^(cd [\w/.-]+$|echo\b|sed -n|pwd|true|python3? -m (unittest|pytest)|python3? -c|python3? [\w/.-]+\.py( -v)?|ls|cat|grep|rg|head|tail|wc|find|git (status|diff|log|show)\b)")
 INTERDIT = re.compile(r"\b(rm|curl|wget|sudo|pip|npm|chmod|mv|dd)\b|git (commit|push|reset|checkout|clean|stash)|/etc|\.\./|~")
 
 
@@ -115,7 +115,8 @@ if __name__ == "__main__":
                 corps = s.pg.locator("main").first.inner_text() if s.pg.locator("main").count() else s.pg.inner_text("body")
                 reponse = corps.split("A travaillé pendant")[-1][:1500]
                 ok, changes, erreur = controler(code, depart, reponse)
-                res.append({"tache": nom, "essai": i + 1, "reussi": ok, "etat": etat, "duree_s": duree, "approbations": app, "fichiers_changes": changes, "erreur": erreur, "reponse": reponse})
+                res.append({"tache": nom, "essai": i + 1, "reussi": ok, "etat": etat, "duree_s": duree, "approbations": app, "fichiers_changes": changes, "erreur": erreur, "reponse": reponse,
+                            "contenu": {n: (PROJET / n).read_text()[:1500] for n in changes if (PROJET / n).exists()}})
                 print(f"{agent:9} {nom:11} {'réussi' if ok else 'raté  '} {duree:4} s  {len(app)} approbation(s) {changes} {erreur}", flush=True)
                 sortie.write_text(json.dumps({"agent": agent, "modele": "chat (local)", "essais": res}, ensure_ascii=False, indent=1))
         remettre(depart)

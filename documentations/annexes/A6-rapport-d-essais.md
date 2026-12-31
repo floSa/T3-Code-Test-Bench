@@ -32,7 +32,7 @@ Chaque geste du manuel a été fait à la souris par un programme (Playwright), 
 | Sauvegarde, restauration, redémarrage | réussi | [exploitation](../../banc-essai/resultats/t3code/exploitation-2026-12-26.txt) |
 | Réseau, cinq situations | voir [A5](A5-fonctionnement-interne.md) | fichiers `reseau-*` |
 | Port ouvert sur la machine seulement | réussi | [ports](../../banc-essai/resultats/t3code/ports-2026-12-26.txt) |
-| Tâches réelles, modèle local | voir [A1](A1-evaluation.md) | fichiers `banc-*` |
+| Tâches réelles, modèle local | OpenCode 16 sur 20 ; Pi refusé, contexte trop court ([A1](A1-evaluation.md)) | [OpenCode](../../banc-essai/resultats/t3code/banc-2026-12-26-opencode.json), [Pi](../../banc-essai/resultats/t3code/banc-2026-12-26-pi.json) |
 
 ## Constats inattendus
 
@@ -43,7 +43,9 @@ Chaque geste du manuel a été fait à la souris par un programme (Playwright), 
 5. Pi, léger seul (4 outils, 1 400 jetons), devient le plus lourd dans T3 Code (91 outils, 19 500 jetons).
 6. Le modèle des titres se rabat tout seul sur Claude Haiku quand le modèle prévu manque : une demande sur l'abonnement, sans question.
 7. Une approbation en attente ne survit pas à un redémarrage : le fil est annulé.
-8. Lancé depuis l'application Claude, T3 Code reçoit ses variables internes. Le script du dépôt les retire.
+8. La documentation dit que Pi en « Auto » se comporte comme « Supervisé ». L'essai montre autre chose : T3 Code lui applique « Accepter les modifications automatiquement ».
+9. Avec le vrai modèle local, une correction demandée s'est accompagnée d'un changement non demandé dans une autre fonction.
+10. Lancé depuis l'application Claude, T3 Code reçoit ses variables internes. Le script du dépôt les retire.
 
 ## Défauts du banc, trouvés et corrigés
 
@@ -55,6 +57,8 @@ Chaque geste du manuel a été fait à la souris par un programme (Playwright), 
 
 | Point | Raison |
 |---|---|
+| Durées avec le modèle local | carte graphique partagée avec d'autres mesures : aucune durée publiée |
+| Modèle local plus grand, ou contexte plus long | un seul modèle disponible |
 | **Claude Code avec un vrai modèle Claude** (0 échange sur les 6 prévus) | la connexion enregistrée sur la machine avait expiré ; se reconnecter demande le propriétaire du compte |
 | Codex, Grok, Copilot et les autres agents avec compte | compte nécessaire |
 | T3 Connect, téléphone, notifications | compte et appareil nécessaires |

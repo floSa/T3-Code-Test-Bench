@@ -1,28 +1,4 @@
 Code
-VB
-velo-boutique
-Approbation
-Clore
-Tests demandés par un autre agent
-machine-essai WSL
-VB
-velo-boutique
-Approbation
-Clore
-Fiche déléguée
-machine-essai WSL
-VB
-velo-boutique
-maintenant
-Clore
-Note de projet
-machine-essai WSL
-VB
-velo-boutique
-1 min
-Clore
-Total du panier
-machine-essai WSL
 Clos
 0
 Afficher ou masquer la barre latérale
@@ -82,6 +58,11 @@ Limité
 
 Agent supervisé
 	Peut se connecter
+Liens d’appairage
+
+captures
+Lien d’appairage ouvert
+	reste 4 min
 machine-essai WSL
 Version
 
