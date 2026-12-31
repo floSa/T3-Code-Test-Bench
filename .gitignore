@@ -1,0 +1,19 @@
+# Données locales : volumes, identifiants, navigateur des captures
+donnees/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+# Secrets
+.env
+*.env.local
+# Modèles et gros fichiers
+*.gguf
+*.safetensors
+*.zip
+*:Zone.Identifier
+# Consignes de travail de l'agent, propres à la machine
+kit/
+CLAUDE.md
+AGENTS.md
+.claude/

@@ -1,0 +1,25 @@
+# Override du docker-compose.yml officiel de T3 Code (copie figée dans service/officiel/, empreinte vérifiée par installer.sh).
+# Règles non négociables, à garder :
+# - versions figées par étiquette exacte ET empreinte @sha256, pull_policy: missing (pas de re-téléchargement) ;
+# - ports publiés sur 127.0.0.1 seulement (`ports: !override` pour remplacer ceux du compose officiel) ;
+# - les services internes (base de données, cache) ne publient aucun port (`ports: !reset []`) ;
+# - données persistantes dans donnees/<solution>/ (variable DONNEES de donnees/<solution>/.env) ou volumes nommés ;
+# - conteneurs, volumes et réseaux préfixés par PREFIXE (banc) ; réseau externe RESEAU créé par installer.sh ;
+# - secrets lus dans l'environnement (--env-file), jamais écrits ici ;
+# - aucune mise à jour automatique (Watchtower ou équivalent) ; restart: unless-stopped.
+name: ${PREFIXE:-banc}-t3code     # PREFIXE et RESEAU viennent de banc.env (exportés par compose.sh)
+
+services:
+  app:                         # À REMPLACER par les services du compose officiel
+    image: REPLACE/IMAGE:0.1.18@sha256:REPLACE
+    container_name: ${PREFIXE:-banc}-t3code
+    pull_policy: missing
+    restart: unless-stopped
+    ports: !override
+      - "127.0.0.1:3773:3773"
+    networks: [banc]
+
+networks:
+  banc:
+    name: ${RESEAU:-banc-local}
+    external: true
