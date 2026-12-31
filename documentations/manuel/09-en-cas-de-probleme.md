@@ -20,7 +20,7 @@
 | Message ou signe | Cause | Remède |
 |---|---|---|
 | « Non installé » dans « Fournisseurs » | programme de l'agent introuvable | installer l'agent, ou donner son chemin à la ligne « Commande » |
-| « Not signed in » pour Claude Code | connexion absente ou expirée | dans un terminal : `claude auth login` |
+| « Non connecté » pour Claude | connexion absente ou expirée | dans un terminal : `claude auth login` |
 | Claude Code connecté au terminal, mais pas dans T3 Code | T3 Code lancé depuis l'application Claude : il peut hériter de ses variables internes | le lancer depuis un terminal ordinaire ; `service/avec-claude.sh` retire ces variables |
 | « Prompt is too long » dès le premier message | modèle local avec une mémoire trop petite pour cet agent | prendre OpenCode, ou un modèle avec plus de contexte (chapitre 07) |
 | Des modèles gratuits en ligne apparaissent dans OpenCode | c'est son réglage d'origine | dans la cage, la configuration ne permet que le modèle local |

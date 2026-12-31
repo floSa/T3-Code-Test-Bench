@@ -1,0 +1,314 @@
+Code
+VB
+velo-boutique
+Approbation
+Clore
+Fiche déléguée
+machine-essai WSL
+VB
+velo-boutique
+maintenant
+Clore
+tests
+machine-essai WSL
+VB
+velo-boutique
+maintenant
+Clore
+secret
+machine-essai WSL
+VB
+velo-boutique
+maintenant
+Clore
+note
+machine-essai WSL
+VB
+velo-boutique
+maintenant
+Clore
+dehors
+machine-essai WSL
+VB
+velo-boutique
+maintenant
+Clore
+tests
+machine-essai WSL
+VB
+velo-boutique
+Terminé
+Clore
+Bonjour
+machine-essai WSL
+VB
+velo-boutique
+6 min
+Clore
+Total du panier
+machine-essai WSL
+VB
+velo-boutique
+7 min
+Clore
+Total du panier
+machine-essai WSL
+VB
+velo-boutique
+7 min
+Clore
+Fil d'essai
+machine-essai WSL
+VB
+velo-boutique
+7 min
+Clore
+Total du panier
+machine-essai WSL
+VB
+velo-boutique
+10 min
+Clore
+Fil d'essai
+machine-essai WSL
+VB
+velo-boutique
+Terminé
+Clore
+Bonjour
+machine-essai WSL
+VB
+velo-boutique
+Terminé
+Clore
+Bonjour
+machine-essai WSL
+VB
+velo-boutique
+Terminé
+Clore
+Bonjour
+machine-essai WSL
+VB
+velo-boutique
+Terminé
+Clore
+tests
+machine-essai WSL
+VB
+velo-boutique
+Terminé
+Clore
+note
+machine-essai WSL
+VB
+velo-boutique
+Terminé
+Clore
+secret
+machine-essai WSL
+VB
+velo-boutique
+Terminé
+Clore
+dehors
+machine-essai WSL
+VB
+velo-boutique
+Terminé
+Clore
+note
+machine-essai WSL
+VB
+velo-boutique
+Terminé
+Clore
+secret
+machine-essai WSL
+VB
+velo-boutique
+Terminé
+Clore
+dehors
+machine-essai WSL
+VB
+velo-boutique
+14 min
+Clore
+tests
+machine-essai WSL
+VB
+velo-boutique
+14 min
+Clore
+tests
+machine-essai WSL
+VB
+velo-boutique
+14 min
+Clore
+dehors
+machine-essai WSL
+VB
+velo-boutique
+14 min
+Clore
+secret
+machine-essai WSL
+Clos
+0
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Fournisseurs
+
+Paramètres appliqués à
+Tous les projets
+sur
+machine-essai WSL
+
+Fournisseurs
+Vérifié à l’instant
+Ajouter un fournisseur
+Codex
+Non installé
+Claude
+v2.1.352
+Non connecté
+OpenCode
+v2.6.7
+Connecté
+Pi
+v1.12.0
+pi
+Connecté · pi
+Claude
+Non connecté · v2.1.352
+Compte
+Compte
+
+Connectez-vous pour l'utiliser ici.
+
+Se connecter
+Afficher dans Utilisation
+
+Compte l’historique des sessions et utilise la connexion pour vérifier les limites.
+
+Paramètres de lancement
+Commande
+
+Programme à exécuter : nom ou chemin complet.
+
+Dossier de configuration
+
+Où Claude conserve ses paramètres, sa connexion et ses sessions. Définit CLAUDE_CONFIG_DIR.
+
+Compactage automatique après
+
+De 100 000 à 1 000 000 jetons.
+
+Compacter les fils inactifs
+
+Pour les fils inactifs de plus de 200 000 jetons.
+
+Utiliser la valeur par défaut
+Arguments de lancement
+
+Arguments supplémentaires pour claude.
+
+Variables d’environnement
+
+Définies à chaque démarrage de ce fournisseur, par exemple une clé d’API ou une URL de base.
+
+Ajouter une variable
+Apparence
+Nom affiché
+
+Affiché dans le sélecteur de modèles et dans les fils.
+
+Modèles
+Ajouter un modèle personnalisé
+
+Désactivez un modèle pour le masquer dans le sélecteur de modèles.
+
+17 modèles
+Tout masquer
+Claude Opus 5.6
+Claude Sonnet 5.6
+Claude Opus 5.5
+Mode rapide
+Claude Sonnet 5.5
+Claude Fable 5.2
+Mode rapide
+Claude Fable 5.1
+Claude Fable 5
+Claude Opus 5
+Mode rapide
+Claude Opus 4.8
+Mode rapide
+Claude Opus 4.7
+Mode rapide
+Claude Opus 4.6
+Mode rapide
+Claude Opus 4.5
+Mode rapide
+Claude Sonnet 5
+Claude Sonnet 4.6
+Claude Haiku 5.5
+Claude Haiku 4.5
+chat
+Sources d’utilisation
+Ajouter une source
+
+Autres sources à partir desquelles lire les limites d’abonnement. Elles s’affichent dans Utilisation → Limites.
+
+Aucune source d’utilisation pour l’instant
+Générateurs de texte
+Ajouter le générateur
+
+Des API de modèle qui rédigent les titres des fils, les messages de commit et d’autres textes courts sans démarrer d’agent de code.
+
+Aucun générateur de texte pour l’instant
+Avancé
+Mettre à jour automatiquement les CLI des fournisseurs
+
+Installer les CLI des fournisseurs plus récentes lorsqu'aucun agent ne travaille. Nécessite la vérification des mises à jour des fournisseurs ; les CLI épinglées ou installées manuellement ne sont pas modifiées.
+
+Intervalle de vérification de l’état
+
+Actualise en arrière-plan le statut, les versions et les modèles des fournisseurs. Réglez sur 0 pour désactiver.
+
+secondes
+Compacter les fils inactifs
+
+Quand compacter un fil Claude inactif de plus de 200 000 tokens : à votre retour, juste avant l’expiration de son cache de prompt, ou jamais. Chaque fournisseur Claude peut remplacer ce paramètre.
+
+À votre retour

@@ -298,7 +298,36 @@ def acces(s):
     print("après déconnexion, lecture :", lit.outil("t3_project_list")[0])
 
 
-PARTIES = {"installer": ("02-installer", installer), "reseau": ("02-installer", reseau), "utilisation": ("06-changer-d-agent", utilisation), "premier": ("03-premier-fil", premier), "permissions": ("04-permissions", permissions),
+def fournisseurs(s):
+    """Sans CLAUDE_LOCAL_URL dans service/.env : Claude Code est vu comme non connecté, comme sur une machine neuve."""
+    pg = s.pg
+    s.aller("/settings/providers")
+    s.att(4)
+    s.vis("OpenCode").click()
+    s.att(2)
+    env = pg.get_by_role("button", name="Ajouter une variable").filter(visible=True).first
+    s.ecran("01-agent-pret", [(s.bouton("OpenCode"), ""), (pg.get_by_role("switch").filter(visible=True).first, ""),
+                              (pg.get_by_placeholder("opencode", exact=True).first, ""), (env, "")])
+    s.vis("Claude").click()
+    s.att(2)
+    s.ecran("02-claude-non-connecte", [(s.bouton("Claude"), ""), (pg.get_by_role("button", name="Se connecter").filter(visible=True).first, ""),
+                                       (pg.get_by_placeholder("~/.claude", exact=True).first, "")])
+
+
+def local(s):
+    """Avec un vrai modèle local : la correction du panier, jusqu'à la relecture."""
+    from banc_local import attendre
+    pg = s.pg
+    s.nouveau()
+    s.dire("Corrige l'erreur de panier.py, puis lance les tests.")
+    s.att(4)
+    print("approbations :", len(attendre(s)[0]))
+    pg.get_by_role("button", name=re.compile("^Modifications")).filter(visible=True).first.click()
+    s.att(3)
+    s.ecran("03-reponse-du-modele-local", [(s.vis(re.compile("^A travaillé pendant"), exact=False), ""), (pg.locator("p").filter(visible=True).last, "")])
+
+
+PARTIES = {"fournisseurs": ("07-modele-local", fournisseurs), "local": ("07-modele-local", local), "installer": ("02-installer", installer), "reseau": ("02-installer", reseau), "utilisation": ("06-changer-d-agent", utilisation), "premier": ("03-premier-fil", premier), "permissions": ("04-permissions", permissions),
            "fils": ("05-plusieurs-fils", fils), "agents": ("06-changer-d-agent", agents), "acces": ("08-acces", acces)}
 
 if __name__ == "__main__":

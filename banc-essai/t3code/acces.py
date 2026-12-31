@@ -5,6 +5,7 @@ Aucun jeton n'est affiché ; les sessions créées ici sont révoquées à la fi
 """
 import json
 import subprocess
+import time
 import urllib.error
 import urllib.request
 
@@ -47,3 +48,21 @@ if __name__ == "__main__":
     ligne("MCP avec ce jeton (il faut une autorisation OAuth à part)", {401, 403}, appel("/mcp", INIT, jeton=jeton))
     t3("auth", "session", "revoke", sid)
     ligne("lecture après révocation", {401}, appel(SHELL, jeton=jeton))
+
+    # adresse d'appairage : une seule fois, et pas après sa durée de vie
+    def code(duree):
+        return json.loads(t3("auth", "pairing", "create", "--ttl", duree, "--label", "essai", "--json"))["credential"]
+
+    def entrer(c):
+        r = appel("/api/auth/browser-session", {"credential": c})
+        return r[0], "session ouverte" if r[0] == 200 else r[1]
+
+    c = code("5m")
+    ligne("code d'appairage, première utilisation", {200}, entrer(c))
+    ligne("même code, seconde utilisation", {401}, entrer(c))
+    c = code("1s")
+    time.sleep(3)
+    ligne("code d'appairage expiré", {401}, entrer(c))
+    for s in json.loads(t3("auth", "session", "list", "--json")):
+        if s.get("client", {}).get("label") == "essai" or s.get("label") == "essai":
+            t3("auth", "session", "revoke", s["sessionId"])

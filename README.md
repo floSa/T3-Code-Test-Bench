@@ -19,8 +19,8 @@
 | Relire et commenter les changements | oui | oui | avec un autre outil |
 | Passer un fil d'un agent à un autre | non | **oui** | non |
 | Reprise seule après un redémarrage | à la réouverture de la session | **oui** | à la main |
-| Téléphone | oui, avec l'abonnement | oui, avec T3 Connect ou un réseau privé (non essayé) | non |
-| Réglage de départ | selon le mode choisi | **accès complet : l'agent agit sans demander** | l'agent demande |
+| Téléphone | oui, avec l'abonnement | oui, avec T3 Connect ou un réseau privé (non essayé) | oui pour Claude Code (Remote Control) |
+| Réglage de départ | mode choisi pour chaque session | **accès complet : l'agent agit sans demander** | propre à chaque agent |
 | Télémétrie de l'éditeur | selon ses réglages | active au départ, se coupe | celle de l'agent |
 | Coût | abonnement Claude | gratuit, plus l'abonnement ou le modèle de chaque agent | idem |
 | À entretenir | rien ou presque | une couche de plus, qui change chaque jour | chaque agent |
@@ -69,7 +69,7 @@ L'adresse n'est accessible que depuis la machine. Suite : [chapitre 02](document
 |---|---|
 | Ce qui sort sur le réseau, réglages d'origine | télémétrie vers `ingest.t3.codes`, et `raw.githubusercontent.com` |
 | Après les réglages du manuel, au repos | rien |
-| Accès sans droit | refusé, 8 vérifications sur 8 |
+| Accès sans droit | refusé, 11 vérifications sur 11 |
 | « Supervisé » protège-t-il les fichiers ? | pas la lecture : Pi lit hors du projet et le fichier `.env` sans demander |
 | Coupure en plein travail | les fils des trois agents repartent seuls |
 | Modèle local | MODELE_LOCAL_RESULTAT |
