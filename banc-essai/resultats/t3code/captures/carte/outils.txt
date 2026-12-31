@@ -1,0 +1,54 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Outils
+
+Paramètres appliqués à
+Tous les projets
+sur
+5246d0e1eadf WSL
+
+Serveurs MCP
+Ajouter un serveur
+Aucun serveur MCP
+
+Ajoutez-en un ici, ou depuis les serveurs de vos agents ci-dessous.
+
+Trouvés dans vos agents
+
+Serveurs issus des propres configurations de vos agents. En ajouter un le copie dans T3 Code sans modifier leurs fichiers.
+
+Aucun serveur MCP trouvé
+
+Ni Claude, ni Codex, ni Grok Build, ni GitHub Copilot, ni Kiro, ni Antigravity, ni fx n’en nomme dans sa configuration.

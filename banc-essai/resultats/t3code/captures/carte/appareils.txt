@@ -1,0 +1,56 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Appareils
+
+Paramètres appliqués à
+Tous les projets
+sur
+Tous les environnements
+
+Appareils
+Utiliser les appareils
+
+Ouvrez des simulateurs et des émulateurs dans le panneau Appareils. Hub : Non installé
+
+Les agents peuvent utiliser les appareils
+
+Les nouvelles sessions d’agent peuvent ouvrir et piloter ces appareils. agent-device : Non installé
+
+Sources d’appareils
+Ajouter une source
+
+Simulateurs locaux
+
+Simulateurs et émulateurs installés sur la machine de cet environnement.

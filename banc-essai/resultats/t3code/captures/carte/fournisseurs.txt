@@ -1,0 +1,127 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Fournisseurs
+
+Paramètres appliqués à
+Tous les projets
+sur
+5246d0e1eadf WSL
+
+Fournisseurs
+Vérifié à l’instant
+Ajouter un fournisseur
+Codex
+Non installé
+Claude
+Non installé
+Codex
+Non installé
+Compte
+Installation
+
+Non installé.
+
+Exécute le programme d’installation de OpenAI, qui peut aussi modifier votre profil shell.
+
+Installer Codex
+Compte
+
+Installez Codex pour vous connecter.
+
+Utiliser une clé d’API
+Se connecter
+Afficher dans Utilisation
+
+Compte l’historique des sessions dans votre page Utilisation.
+
+Paramètres de lancement
+Commande
+
+Programme à exécuter : nom ou chemin complet.
+
+Dossier de configuration
+
+Où Codex conserve ses paramètres, sa connexion et ses sessions. Définit CODEX_HOME.
+
+Dossier du compte
+
+Connexion distincte pour un second compte.
+
+Arguments de lancement
+
+Arguments supplémentaires pour codex app-server.
+
+Variables d’environnement
+
+Définies à chaque démarrage de ce fournisseur, par exemple une clé d’API ou une URL de base.
+
+Ajouter une variable
+Apparence
+Nom affiché
+
+Affiché dans le sélecteur de modèles et dans les fils.
+
+Modèles
+Ajouter un modèle personnalisé
+
+Aucun modèle pour l’instant. Ils apparaîtront ici une fois ce fournisseur configuré.
+
+Sources d’utilisation
+Ajouter une source
+
+Autres sources à partir desquelles lire les limites d’abonnement. Elles s’affichent dans Utilisation → Limites.
+
+Aucune source d’utilisation pour l’instant
+Générateurs de texte
+Ajouter le générateur
+
+Des API de modèle qui rédigent les titres des fils, les messages de commit et d’autres textes courts sans démarrer d’agent de code.
+
+Aucun générateur de texte pour l’instant
+Avancé
+Mettre à jour automatiquement les CLI des fournisseurs
+
+Installer les CLI des fournisseurs plus récentes lorsqu'aucun agent ne travaille. Nécessite la vérification des mises à jour des fournisseurs ; les CLI épinglées ou installées manuellement ne sont pas modifiées.
+
+Intervalle de vérification de l’état
+
+Actualise en arrière-plan le statut, les versions et les modèles des fournisseurs. Réglez sur 0 pour désactiver.
+
+secondes
+Compacter les fils inactifs
+
+Quand compacter un fil Claude inactif de plus de 200 000 tokens : à votre retour, juste avant l’expiration de son cache de prompt, ou jamais. Chaque fournisseur Claude peut remplacer ce paramètre.
+
+À votre retour

@@ -1,0 +1,42 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+SnapShots
+SnapShots
+
+Disponible uniquement dans l’app desktop.
+
+SnapShots
+
+Capturez une fenêtre et joignez-la à votre brouillon actuel.

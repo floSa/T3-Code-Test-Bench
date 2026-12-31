@@ -1,0 +1,7 @@
+T3 Code 0.1.18, installation neuve, 100 s, réglage : par défaut (2026-12-26)
+noms cherchés (DNS) :
+  ingest.t3.codes  (1)
+  raw.githubusercontent.com  (1)
+serveurs joints en HTTPS ou HTTP (connexions, octets envoyés, chiffrement compris) :
+  ingest.t3.codes  1 connexion(s)  2519 octets
+  raw.githubusercontent.com  1 connexion(s)  2103 octets

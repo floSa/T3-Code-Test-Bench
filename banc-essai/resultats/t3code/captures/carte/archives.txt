@@ -1,0 +1,50 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Archives
+
+Paramètres appliqués à
+Tous les projets
+sur
+Tous les environnements
+
+Fils archivés
+Aucun fil archivé
+
+Les fils que vous archivez restent ici et peuvent être restaurés à tout moment.
+
+Archiver un fil
+Depuis son menu dans la barre latérale.
+Fils clos
+Retiré de Clos.

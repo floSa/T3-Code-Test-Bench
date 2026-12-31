@@ -1,0 +1,5 @@
+T3 Code 0.1.18, installation neuve, 100 s, réglage : T3CODE_TELEMETRY_ENABLED=false (2026-12-26)
+noms cherchés (DNS) :
+  raw.githubusercontent.com  (1)
+serveurs joints en HTTPS ou HTTP (connexions, octets envoyés, chiffrement compris) :
+  raw.githubusercontent.com  1 connexion(s)  2103 octets

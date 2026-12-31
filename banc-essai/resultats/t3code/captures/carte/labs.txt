@@ -1,0 +1,79 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Labs
+Ces fonctionnalités sont EXPÉRIMENTALES.
+Ce qui se trouve ici peut cesser de fonctionner, changer ou disparaître à tout moment
+
+Paramètres appliqués à
+Tous les projets
+sur
+Tous les environnements
+
+Bêta
+Barre latérale classique (regrouper par projet)
+
+Regroupe les fils de la barre latérale dans des dossiers de projet. Les fils épinglés restent en haut, les fils reportés et clos restent sous les dossiers.
+
+Groupes de fils
+
+Dans la barre latérale, choisissez « Ajouter à un groupe… » ou « Déplacer vers un groupe… » (sous « Organiser » si présent). Les forks et les fils lancés par l’agent rejoignent automatiquement le groupe. Les sous-agents restent à part.
+
+Fond à la couleur du groupe
+
+Teinte un groupe de fils et ses fils avec la couleur de l'icône du groupe.
+
+Mode diffusion
+
+Masquer à l’écran les adresses e-mail, les adresses IP et les clés API détectées. Certaines informations peuvent rester visibles. Le texte envoyé et copié reste inchangé.
+
+Liens invités
+
+Partagez un fil avec un invité qui le suit en direct dans un navigateur et envoie des messages que vous approuvez. Nécessite T3 Connect : connectez-vous et associez cette machine dans Partage et accès. La désactivation arrête tous les liens invités.
+
+Workflows
+
+Exécutez des workflows en plusieurs étapes à partir des fichiers du dossier workflows du répertoire T3 de ce serveur. Ouvrez-les depuis la palette de commandes. Tant que c'est désactivé, rien dans ce dossier ne s'exécute ; les exécutions attendent sa réactivation.
+
+Compactage en arrière-plan
+
+Prépare le contexte pendant que l’agent travaille avec Codex, Claude, Pi, OpenCode 1.x. Pour OpenCode 2.3.1+, les changements prennent effet au prochain démarrage du serveur par T3 Code. Lors des tests avec Codex, les pauses sont passées de 7 à 8 secondes à environ 20 ms. Codex nécessite la compaction à distance v2 et applique les changements au tour suivant.
+
+Checkout rapide des worktrees
+
+Sous Windows et Linux, prépare le worktree d’un nouveau fil pendant que vous écrivez. Sans envoi, il est supprimé au bout de cinq minutes. Sur Mac, clone les nouveaux worktrees depuis un checkout en cache, supprimé quand vous désactivez cette option.
+
+Supprimer les anciens appels d’outils
+
+Supprime définitivement les appels d’outils et le raisonnement après 2 jours d’inactivité d’un sous-agent ou 30 jours pour un autre fil, et les longues entrées et sorties d’outils antérieures à un compactage après 2 jours. Les messages et les réponses restent. S’exécute seulement quand la base de données dépasse 1 Gio.

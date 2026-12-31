@@ -1,0 +1,5 @@
+{ "providers": { "local": {
+  "baseUrl": "$LLM_CENTRAL_URL", "api": "openai-completions", "apiKey": "$LLM_CENTRAL_KEY",
+  "models": [{ "id": "chat", "name": "chat local", "input": ["text"], "contextWindow": 16384, "maxTokens": 4096,
+               "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 } }]
+} } }

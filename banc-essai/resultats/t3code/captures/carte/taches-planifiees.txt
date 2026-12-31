@@ -1,0 +1,68 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Tâches planifiées
+
+Paramètres appliqués à
+Tous les projets
+sur
+Tous les environnements
+
+Tâches planifiées
+Nouvelle tâche
+5246d0e1eadf WSL
+Pas encore de tâche planifiée
+
+Une tâche exécute un prompt selon un planning, dans un checkout du projet ou un nouveau worktree, et apparaît comme un fil dans la barre latérale quand elle s’exécute.
+
+Partir d’un exemple
+Tous les jours à 02:00
+Vérification nocturne des dépendances
+Mettre à jour les dépendances obsolètes et ouvrir une PR si les tests passent.
+Utiliser le modèle
+En semaine à 09:30
+Trier les nouvelles issues
+Étiqueter et résumer les issues ouvertes depuis hier.
+Utiliser le modèle
+Toutes les 6 heures
+Surveiller les tests instables
+Relancer la suite instable et signaler les tests qui ont échoué deux fois.
+Utiliser le modèle
+Déroulement d’une exécution
+À l’heure prévue
+La tâche démarre à son heure, tant que l’environnement est en marche.
+Dans son espace de travail
+Un checkout du projet ou un nouveau worktree, avec le modèle choisi.
+Sous forme de fil
+Elle arrive dans la barre latérale comme un fil, comme toute autre exécution.

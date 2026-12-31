@@ -1,0 +1,26 @@
+POST /v2/events 440 octets
+{
+ "schemaVersion": 2,
+ "tier": "minimal",
+ "installId": "7410db0639a10fbce6ab995e1e6ad0f8d55d407b962e158a0bba1a74a612a8f0",
+ "context": {
+  "appVersion": "0.1.18",
+  "channel": "stable",
+  "platform": "linux",
+  "os": "Linux",
+  "arch": "x64",
+  "serverMode": "web",
+  "clientType": "cli-web-client"
+ },
+ "events": [
+  {
+   "uuid": "01a2b1a7-97f2-716f-9720-0b24c04ab07f",
+   "event": "server.boot.heartbeat",
+   "timestamp": "2026-12-26T09:21:20.370Z",
+   "properties": {
+    "threadCount": 0,
+    "projectCount": 0
+   }
+  }
+ ]
+}

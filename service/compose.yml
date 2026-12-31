@@ -1,0 +1,30 @@
+# T3 Code dans une cage. 0.0.0.0 ne vaut qu'à l'intérieur du conteneur : le port n'est publié que sur 127.0.0.1.
+name: ${PREFIXE}-${SOLUTION}
+services:
+  t3code:
+    image: essai-t3code:${VERSION}
+    container_name: essai-t3code
+    build:
+      context: ../donnees/telechargements
+      dockerfile: ../../service/Dockerfile
+      args: {T3_VERSION: "${VERSION}", OPENCODE_VERSION: "${OPENCODE_VERSION}", PI_VERSION: "${PI_VERSION}"}
+    hostname: machine-essai
+    init: true
+    ports: ["127.0.0.1:3773:3773"]
+    environment:
+      # Télémétrie coupée par défaut. TELEMETRIE=true ne sert qu'à la mesure « avant ».
+      T3CODE_TELEMETRY_ENABLED: "${TELEMETRIE:-false}"
+      T3CODE_TELEMETRY_HOST: "${TELEMETRIE_HOTE:-https://ingest.t3.codes}"
+      OPENCODE_DISABLE_AUTOUPDATE: "1"
+    env_file: [{path: .env, required: false}]
+    volumes:
+      - ../donnees/t3code/home:/home/essai
+      - ../donnees/t3code/projets:/projets
+    networks: [banc, llm-net]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 3g
+    pids_limit: 600
+networks:
+  banc: {name: "${RESEAU}", external: true}
+  llm-net: {external: true}

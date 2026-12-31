@@ -3,9 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 set -a; . banc-essai/communs/banc.env; set +a
-docker network inspect "$RESEAU" >/dev/null 2>&1 || docker network create "$RESEAU" >/dev/null
-service/compose.sh up -d
-pret=0
-for _ in $(seq 90); do curl -s -m 5 -o /dev/null -w '%{http_code}' "$URL_UI/" | grep -qE '^(200|30[0-9])$' && { pret=1; break; }; sleep 2; done
-[ $pret = 1 ] || { echo "pas de réponse sur $URL_UI après 3 minutes : voir service/compose.sh logs --tail 50" >&2; exit 1; }
-echo "Interface : $URL_UI  (identifiants : donnees/IDENTIFIANTS-LOCAUX.txt)"
+service/compose.sh up -d --quiet-pull 2>&1 | tail -2
+for _ in $(seq 90); do curl -sf -m 5 -o /dev/null "$URL_UI/" && break; sleep 1; done
+curl -sf -m 5 -o /dev/null "$URL_UI/" || { echo "pas de réponse sur $URL_UI : voir service/compose.sh logs" >&2; exit 1; }
+echo "T3 Code répond sur $URL_UI. Pour y entrer : service/lien.sh"

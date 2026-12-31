@@ -1,0 +1,63 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Projets
+
+Paramètres appliqués à
+Tous les projets
+sur
+Tous les environnements
+
+Choisir un projet
+
+Choisissez un projet pour gérer son nom, son icône, ses checkouts et ses actions.
+
+Ajouter un projet
+Importer les projets et leurs fils
+Importer les projets et leurs fils
+
+5246d0e1eadf WSL
+
+Ouvrir
+Actions par défaut
+
+Héritées par chaque projet de cet environnement, sauf si elles y sont remplacées.
+
+Aucune action configurée.
+
+Ajouter une action
+
+S’exécute dans le checkout ou le worktree de chaque projet, avec un raccourci facultatif.
+
+Ajouter

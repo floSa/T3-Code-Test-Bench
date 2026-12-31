@@ -1,0 +1,852 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Raccourcis clavier
+
+Paramètres appliqués à
+Tous les projets
+sur
+Tous les environnements
+
+Raccourcis clavier
+Ajouter un raccourci clavier
+Navigation
+Palette de commandes : afficher/masquer
+
+Quand
+!terminalFocus
+
+Ctrl
+K
+Éditeur : ouvrir le favori
+
+Quand
+Toujours
+
+Ctrl
+O
+Sélecteur de fichiers : afficher/masquer
+
+Quand
+!terminalFocus
+
+Ctrl
+P
+Navigation : précédent
+
+Quand
+!terminalFocus
+
+Ctrl
+[
+Navigation : suivant
+
+Quand
+!terminalFocus
+
+Ctrl
+]
+Recherche dans le projet : afficher/masquer
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+F
+Panneau de droite : fermer
+
+Quand
+!terminalFocus
+
+Ctrl
+W
+Panneau de droite : nouveau
+
+Quand
+rightPanelOpen && !terminalFocus
+
+Ctrl
+T
+Panneau de droite : afficher/masquer
+
+Quand
+Toujours
+
+Ctrl
+Alt
+B
+Panneau de droite : agrandir/restaurer
+
+Quand
+Toujours
+
+Ctrl
+Alt
+E
+Barre latérale : afficher/masquer
+
+Quand
+Toujours
+
+Ctrl
+B
+Conversations
+Discussion : citer la sélection
+
+Aucun raccourci clavier attribué. Cliquez sur Non attribué pour en définir un.
+
+Non attribué
+Discussion : rechercher
+
+Quand
+!terminalFocus && !previewFocus
+
+Ctrl
+F
+Discussion : nouvelle
+
+Quand
+!terminalFocus
+
+Ctrl
+N
+Discussion : nouvelle
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+O
+Discussion : nouvelle en local
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+N
+Discussion : nouvelle sans projet
+
+Quand
+!terminalFocus
+
+Ctrl
+Alt
+N
+Pull request : copier le numéro
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+K
+Copier le lien : Panneau droit ou fil
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+C
+File d’attente : modifier le dernier message en attente
+
+Quand
+composerFocus
+
+Alt
+Up
+Fil : aller à : 1
+
+Quand
+!modelPickerOpen && isDesktop
+
+Ctrl
+1
+Fil : aller à : 2
+
+Quand
+!modelPickerOpen && isDesktop
+
+Ctrl
+2
+Fil : aller à : 3
+
+Quand
+!modelPickerOpen && isDesktop
+
+Ctrl
+3
+Fil : aller à : 4
+
+Quand
+!modelPickerOpen && isDesktop
+
+Ctrl
+4
+Fil : aller à : 5
+
+Quand
+!modelPickerOpen && isDesktop
+
+Ctrl
+5
+Fil : aller à : 6
+
+Quand
+!modelPickerOpen && isDesktop
+
+Ctrl
+6
+Fil : aller à : 7
+
+Quand
+!modelPickerOpen && isDesktop
+
+Ctrl
+7
+Fil : aller à : 8
+
+Quand
+!modelPickerOpen && isDesktop
+
+Ctrl
+8
+Fil : aller à : 9
+
+Quand
+!modelPickerOpen && isDesktop
+
+Ctrl
+9
+Fil : suivant
+
+Quand
+isDesktop
+
+Ctrl
+Tab
+Fil : suivant
+
+Quand
+Toujours
+
+Ctrl
+Shift
+]
+Fil : tour suivant
+
+Aucun raccourci clavier attribué. Cliquez sur Non attribué pour en définir un.
+
+Non attribué
+Fil : épingler
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+P
+Fil : détacher dans une fenêtre
+
+Aucun raccourci clavier attribué. Cliquez sur Non attribué pour en définir un.
+
+Non attribué
+Fil : précédent
+
+Quand
+isDesktop
+
+Ctrl
+Shift
+Tab
+Fil : précédent
+
+Quand
+Toujours
+
+Ctrl
+Shift
+[
+Fil : tour précédent
+
+Aucun raccourci clavier attribué. Cliquez sur Non attribué pour en définir un.
+
+Non attribué
+Fils récents : suivant
+
+Aucun raccourci clavier attribué. Cliquez sur Non attribué pour en définir un.
+
+Non attribué
+Fils récents : précédent
+
+Aucun raccourci clavier attribué. Cliquez sur Non attribué pour en définir un.
+
+Non attribué
+Fil : régénérer le titre
+
+Aucun raccourci clavier attribué. Cliquez sur Non attribué pour en définir un.
+
+Non attribué
+Fil : clore
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+S
+File d’attente : envoyer le premier message en attente
+
+Quand
+(!terminalFocus && (!editableFocus || composerFocus)) && ((isMac || !composerFocus) || composerEmpty)
+
+Ctrl
+Enter
+File d’attente : envoyer le premier message en attente
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+Enter
+Fil : arrêter
+
+Quand
+(!terminalFocus && !previewFocus) && (!editableFocus || (composerFocus && composerEmpty))
+
+Esc
+Fil : Basculer entre lu et non lu
+
+Aucun raccourci clavier attribué. Cliquez sur Non attribué pour en définir un.
+
+Non attribué
+Fil : annuler
+
+Quand
+!terminalFocus && !editableFocus
+
+Ctrl
+Z
+Zone de saisie
+Zone de saisie : branche
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+G
+Zone de saisie : changer d’hôte
+
+Aucun raccourci clavier attribué. Cliquez sur Non attribué pour en définir un.
+
+Non attribué
+Zone de saisie : diminuer l’effort
+
+Quand
+(!terminalFocus && !previewFocus) && (!editableFocus || composerFocus)
+
+Ctrl
+Shift
+,
+Zone de saisie : démarrer ou terminer la dictée
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+D
+Zone de saisie : effort
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+E
+Zone de saisie : hôte
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+H
+Zone de saisie : augmenter l’effort
+
+Quand
+(!terminalFocus && !previewFocus) && (!editableFocus || composerFocus)
+
+Ctrl
+Shift
+.
+Zone de saisie : mode
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+A
+Zone de saisie : worktree précédent
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+L
+Zone de saisie : action inverse (file d’attente ou réorientation)
+
+Quand
+composerFocus && turnRunning
+
+Ctrl
+Enter
+Zone de saisie : envoyer et démarrer un nouveau fil
+
+Quand
+composerFocus && !draftThreadRoute
+
+Ctrl
+Alt
+Enter
+Zone de saisie : envoyer et passer au fil suivant
+
+Quand
+(composerFocus && !draftThreadRoute) && !turnRunning
+
+Ctrl
+Enter
+Zone de saisie : démarrer en arrière-plan
+
+Quand
+composerFocus && draftThreadRoute
+
+Ctrl
+Alt
+Enter
+Zone de saisie : démarrer en arrière-plan
+
+Quand
+composerFocus && draftThreadRoute
+
+Ctrl
+Enter
+Zone de saisie : mettre de côté
+
+Quand
+!terminalFocus
+
+Ctrl
+S
+Zone de saisie : espace de travail
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+X
+Sélecteur de modèle : aller à : 1
+
+Quand
+modelPickerOpen && isDesktop
+
+Ctrl
+1
+Sélecteur de modèle : aller à : 2
+
+Quand
+modelPickerOpen && isDesktop
+
+Ctrl
+2
+Sélecteur de modèle : aller à : 3
+
+Quand
+modelPickerOpen && isDesktop
+
+Ctrl
+3
+Sélecteur de modèle : aller à : 4
+
+Quand
+modelPickerOpen && isDesktop
+
+Ctrl
+4
+Sélecteur de modèle : aller à : 5
+
+Quand
+modelPickerOpen && isDesktop
+
+Ctrl
+5
+Sélecteur de modèle : aller à : 6
+
+Quand
+modelPickerOpen && isDesktop
+
+Ctrl
+6
+Sélecteur de modèle : aller à : 7
+
+Quand
+modelPickerOpen && isDesktop
+
+Ctrl
+7
+Sélecteur de modèle : aller à : 8
+
+Quand
+modelPickerOpen && isDesktop
+
+Ctrl
+8
+Sélecteur de modèle : aller à : 9
+
+Quand
+modelPickerOpen && isDesktop
+
+Ctrl
+9
+Sélecteur de modèle : fournisseur suivant
+
+Quand
+modelPickerOpen
+
+Ctrl
+Shift
+Down
+Sélecteur de modèle : fournisseur précédent
+
+Quand
+modelPickerOpen
+
+Ctrl
+Shift
+Up
+Sélecteur de modèle : afficher/masquer
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+M
+Terminal
+Terminal : fermer
+
+Quand
+terminalFocus
+
+Ctrl
+W
+Terminal : nouveau
+
+Quand
+terminalFocus
+
+Ctrl
+N
+Terminal : suivant
+
+Quand
+terminalFocus && !isMac
+
+Ctrl
+Alt
+]
+Terminal : suivant
+
+Quand
+terminalFocus && isMac
+
+Shift
+Meta
+]
+Terminal : précédent
+
+Quand
+terminalFocus && !isMac
+
+Ctrl
+Alt
+[
+Terminal : précédent
+
+Quand
+terminalFocus && isMac
+
+Shift
+Meta
+[
+Terminal : scinder
+
+Quand
+terminalFocus
+
+Ctrl
+D
+Terminal : scinder verticalement
+
+Quand
+terminalFocus
+
+Ctrl
+Shift
+D
+Terminal : afficher/masquer
+
+Quand
+Toujours
+
+Ctrl
+J
+Aperçu et diff
+Diff : afficher/masquer
+
+Quand
+!terminalFocus
+
+Ctrl
+D
+Aperçu : rechercher dans la page
+
+Quand
+previewFocus
+
+Ctrl
+F
+Aperçu : focus sur l’URL
+
+Quand
+previewFocus
+
+Ctrl
+L
+Aperçu : actualiser
+
+Quand
+previewFocus
+
+Ctrl
+R
+Aperçu : réinitialiser le zoom
+
+Quand
+previewFocus
+
+Ctrl
+0
+Aperçu : afficher/masquer
+
+Quand
+Toujours
+
+Ctrl
+Shift
+J
+Aperçu : zoom avant
+
+Quand
+previewFocus
+
+Ctrl
++
+Aperçu : zoom avant
+
+Quand
+previewFocus
+
+Ctrl
+=
+Aperçu : zoom arrière
+
+Quand
+previewFocus
+
+Ctrl
+-
+Apparence
+Apparence : alterner
+
+Quand
+!terminalFocus
+
+Ctrl
+Alt
+Shift
+A
+Thème : sélectionner
+
+Quand
+!terminalFocus
+
+Ctrl
+Alt
+A
+Éditeur de thème : afficher/masquer
+
+Quand
+Toujours
+
+Ctrl
+Alt
+Shift
+T
+Autre
+Panneau du fil : afficher/masquer
+
+Quand
+!terminalFocus
+
+Ctrl
+Shift
+B
+Utilisation : Afficher ou masquer
+
+Quand
+!terminalFocus
+
+Ctrl
+U
+Utilisation : coût
+
+Quand
+usagePageOpen
+
+C
+Utilisation : jetons
+
+Quand
+usagePageOpen
+
+T
+Utilisation : limites
+
+Quand
+usagePageOpen
+
+L
+Utilisation : période : dernières 24 h
+
+Quand
+usagePageOpen
+
+Ctrl
+Shift
+1
+Utilisation : période : 7 jours
+
+Quand
+usagePageOpen
+
+Ctrl
+Shift
+2
+Utilisation : période : 30 jours
+
+Quand
+usagePageOpen && isMac
+
+Ctrl
+Alt
+3
+Utilisation : période : 30 jours
+
+Quand
+usagePageOpen && !isMac
+
+Ctrl
+Shift
+3
+Utilisation : période : 90 jours
+
+Quand
+usagePageOpen && isMac
+
+Ctrl
+Alt
+4
+Utilisation : période : 90 jours
+
+Quand
+usagePageOpen && !isMac
+
+Ctrl
+Shift
+4
+Rouvrir l’onglet fermé
+
+Quand
+Toujours
+
+Ctrl
+Shift
+T
+Activer la zone de travail suivante
+
+Quand
+Toujours
+
+F6
+Activer la zone de travail suivante
+
+Quand
+Toujours
+
+Ctrl
+F6
+Activer la zone de travail précédente
+
+Quand
+Toujours
+
+Ctrl
+Shift
+F6
+Activer la zone de travail précédente
+
+Quand
+Toujours
+
+Shift
+F6

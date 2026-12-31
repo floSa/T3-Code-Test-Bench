@@ -1,0 +1,90 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Maintenance
+
+Paramètres appliqués à
+Tous les projets
+sur
+Tous les environnements
+
+Mises à jour
+Vérification des mises à jour des fournisseurs
+
+Vérifie si des versions plus récentes des CLI de fournisseurs installées sont disponibles et récupère les mises à jour du catalogue de modèles. Désactivé, les nouveaux modèles peuvent ne pas apparaître.
+
+Poursuivre les fils après un redémarrage
+
+Reprend automatiquement les fils interrompus après une mise à jour, un plantage ou un redémarrage de la machine dans les environnements sélectionnés.
+
+Activité en arrière-plan
+Activité en arrière-plan
+
+Suspend les sondages pour les clients inactifs, les hôtes verrouillés ou en mode basse consommation.
+
+Équilibré
+Empêcher la mise en veille pendant que les agents travaillent
+
+Empêche l’ordinateur de se mettre en veille pendant que les agents travaillent, puis le laisse se mettre en veille quand ils ont terminé. Fermer le capot d’un portable le met quand même en veille.
+
+Artefacts et journaux
+Supprimer les anciens artefacts du navigateur
+
+Supprime les captures du navigateur enregistrées après ce nombre de jours. Les liens vers les anciennes captures ne s’ouvriront plus.
+
+Désactivé
+Supprimer les anciens journaux archivés
+
+Supprime les fichiers journaux archivés inactifs après ce nombre de jours. Les journaux actuels sont conservés.
+
+Désactivé
+Nettoyage
+Supprimer maintenant
+
+Activez une règle de nettoyage pour utiliser cette option.
+
+Supprimer maintenant
+Dernière exécution
+0 supprimés, 0 conservés
+Diagnostics
+Retours des agents
+
+À votre demande, les agents vous présentent un court rapport sur T3 Code et l'envoient à l'équipe T3 si vous l'approuvez.
+
+À ma demande
+Diagnostics
+
+Inspectez les processus, l’utilisation des ressources et les journaux de cet environnement.
+
+Voir les diagnostics

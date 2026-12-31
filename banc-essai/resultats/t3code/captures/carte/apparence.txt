@@ -1,0 +1,120 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Apparence
+Couleurs et thèmes
+Jeu de couleurs
+Système
+Clair
+Sombre
+Thèmes
+Créer un thème
+Ajouter le thème
+T3 Code
+T3 Chat
+Grove
+Ocean
+Ember
+Iris
+Interface
+Contraste
+
+Ajustez le contraste des couleurs et des bordures dans toute l’interface.
+
+100%
+Opacité du verre
+
+Des valeurs plus élevées rendent les menus, les boîtes de dialogue et la zone de saisie plus opaques.
+
+80%
+Largeur de panneau partagée
+
+Utilise la même largeur de panneau de droite dans chaque fil. Si désactivé, chaque fil conserve sa propre largeur.
+
+Largeur de la discussion
+
+Définissez la largeur maximale des messages et de la zone de saisie sur les grands écrans.
+
+Confortable
+Largeur des aperçus HTML
+
+Permet aux aperçus HTML d’une discussion d’être plus larges que ses messages, qui restent centrés.
+
+Comme la discussion
+Détails du fil
+
+Choisissez ce qu’affiche la carte des détails du fil. Sur la carte, faites un clic droit pour cette liste ou faites glisser un élément pour le déplacer.
+
+11 sur 16 activés
+Lignes de fil de la barre latérale
+
+Choisissez ce qu’affichent les cartes de fil de la barre latérale, et où.
+
+Personnaliser
+Affichage de l’effort
+
+Afficher l’effort de raisonnement dans la zone de saisie par son nom, comme Élevé, ou sous forme de barres.
+
+Mot
+Afficher les formules
+
+Composer les formules LaTeX, comme $x^2$ ou \[x^2\], dans les messages et les aperçus Markdown. La zone de saisie garde la source TeX modifiable.
+
+Avancé
+Typographie
+Police de l’interface
+
+Tout ce qui est hors des blocs de code et du terminal.
+
+16 px
+
+Use 
+frontend-design
+ to fix the flaky test in 
+surface.test.ts
+ and align the header with 
+SettingsPanels.tsx
+ before shipping.
+
+Police monospace
+
+Blocs de code, diffs, aperçus de fichiers et terminal.
+
+13 px
+→ t3code git:(main) ✗ vpr dev VITE v7.1.1 ready in 1.24s → Local: http://127.0.0.1:5173/ → Network: http://192.168.1.24:5173/ ✓ 85 passed △ 2 warnings ✗ 0 failed READY watching for changes, press q to quit → t3code git:(main) ✗
+Retour à la ligne
+
+Renvoie à la ligne les lignes longues dans les blocs de code, les diffs et les aperçus de fichiers par défaut.
+
+Avancé

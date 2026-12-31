@@ -1,0 +1,88 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Navigateur
+
+Paramètres appliqués à
+Tous les projets
+sur
+Tous les environnements
+
+Accès des agents
+Accès des agents au navigateur
+
+Autorise les agents à utiliser le navigateur partagé. Les projets peuvent remplacer ce paramètre.
+
+Navigation
+
+Disponible uniquement dans l’app desktop.
+
+Profils du navigateur
+
+Les profils séparent les cookies et les identifiants. Les données de navigation privée sont effacées à la fermeture de l’app.
+
+Ajouter un profil
+Default
+Par défaut
+Ouvrir les liens dans
+
+Où s’ouvrent les liens de la discussion et du terminal. Maintenez ⌘ ou Ctrl en cliquant sur un lien pour l’ouvrir dans tous les cas dans votre navigateur par défaut.
+
+Votre navigateur par défaut
+Afficher automatiquement l’aperçu flottant
+
+Affiche l’aperçu flottant quand un agent ouvre un navigateur ou un appareil, sauf si l’agent indique le contraire, et quand vous fermez le panneau de droite.
+
+Moteur de recherche
+
+Ce que la barre d’adresse recherche quand vous saisissez autre chose qu’une URL.
+
+DuckDuckGo
+Avancé
+Enregistrements
+
+Disponible uniquement dans l’app desktop.
+
+Fréquence d’images des enregistrements du navigateur
+
+Fréquence d’enregistrement maximale. 30 i/s économise le CPU et l’espace ; 60 i/s est plus fluide.
+
+30 fps
+Afficher les touches pressées dans les enregistrements
+
+Affiche les touches et raccourcis pressés dans les nouveaux enregistrements. Les champs de mot de passe sont exclus.
+
+Afficher les clics dans les enregistrements
+
+Met en évidence les clics et les boutons maintenus dans les nouveaux enregistrements.

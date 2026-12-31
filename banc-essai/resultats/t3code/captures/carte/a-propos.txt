@@ -1,0 +1,63 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+À propos
+App
+Version
+0.1.18
+
+Version actuelle de l’application.
+
+App mobile
+
+Connectez-vous à votre serveur depuis votre téléphone ou votre tablette.
+
+iPhone et iPad
+Android
+Page d’accueil
+
+Voyez vos agents, importez des projets et configurez votre téléphone.
+
+Ouvrir
+Mentions légales
+Politique de confidentialité
+
+Comment nous traitons vos données, y compris les données d’utilisation du produit pseudonymisées collectées par T3 Code.
+
+Voir la politique
+Licences open source
+
+Mentions relatives aux dépendances, ressources et outils facultatifs utilisés par T3 Code.
+
+Voir les licences

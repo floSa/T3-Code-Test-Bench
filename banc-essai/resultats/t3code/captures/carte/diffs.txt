@@ -1,0 +1,63 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Diffs et pull requests
+Diffs
+Disposition du diff
+
+Affiche les diffs empilés ou côte à côte. Le bouton de la barre d’outils du diff modifie aussi ce paramètre.
+
+Empilé
+Masquer les modifications d’espaces
+
+Définit si le panneau de diff ignore par défaut les modifications qui ne concernent que les espaces.
+
+État par défaut des fichiers du diff
+
+Ouvre les fichiers développés ou réduits à l’ouverture des diffs ou de l’onglet Code d’une pull request.
+
+Réduits
+Couleurs du diff
+
+Choisissez les couleurs des ajouts et des suppressions, y compris les compteurs de modifications.
+
+Rouge et vert
+Pull requests
+Ouvrir proactivement les panneaux des sous-agents, des pull requests et des modifications
+
+Ouvre d’abord les sous-agents actifs et les pull requests associées. Sinon, ouvre Modifications pour des changements touchant au moins 3 fichiers ou 50 lignes.
+
+Ouvrir les pull requests dans T3 Code
+
+Un clic sur un lien de pull request l’ouvre dans T3 Code. Désactivez cette option pour ouvrir ces liens comme les autres, sur votre hébergeur git.

@@ -1,0 +1,77 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Voix
+
+Paramètres appliqués à
+Tous les projets
+sur
+Tous les environnements
+
+Transcription
+Transcrire avec
+
+Votre première dictée utilise 5246d0e1eadf WSL, l’audio reste donc sur cet ordinateur.
+
+5246d0e1eadf WSL
+Modèle
+
+Cohere Transcribe 2 Nano · 503 MB · Non téléchargé
+
+Télécharger
+Langue
+
+Parakeet Unified English 0.6B utilise une seule langue fixe.
+
+Auto (anglais)
+Votre dictionnaire
+
+Noms et termes à orthographier à votre façon, enregistrés sur cet appareil.
+
+Ajouter
+Nettoyer les transcriptions
+
+Désactivé par défaut. Envoie la transcription et le texte du brouillon voisin, jamais l’audio, au modèle de nettoyage.
+
+Audio brut
+
+Joignez un enregistrement sans le transcrire si le modèle accepte les fichiers audio.
+
+Avancé
+Lire à voix haute
+Fournisseur vocal
+
+Lisez les réponses terminées avec le bouton de lecture à côté de Copier. Les fournisseurs hébergés reçoivent le texte via l’environnement sélectionné ; un modèle local s’y exécute.
+
+Désactivé

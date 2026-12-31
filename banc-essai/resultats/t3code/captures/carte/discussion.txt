@@ -1,0 +1,88 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Discussion
+Zone de saisie
+Zone de saisie en texte enrichi
+
+Affiche le Markdown mis en forme pendant la saisie.
+
+Raccourci d’envoi
+
+Choisissez quand Enter envoie un prompt ou insère une nouvelle ligne
+
+Enter
+Redimensionner les images jointes
+
+Redimensionne les images jointes à 2000px maximum sur le côté le plus long. Désactivez pour conserver les dimensions d’origine jusqu’à 10 Mo ; certains fournisseurs refusent les images trop grandes dans les longs fils. Enregistré sur cet appareil.
+
+Avancé
+Relances
+Comportement des relances
+
+Mettez les relances en file d’attente pendant que l’agent travaille, ou réorientez l’exécution en cours. Appuyez sur Ctrl + Enter pour faire l’inverse pour un message.
+
+Réorienter
+Sous-agents et discussions annexes
+Ouvrir les sous-agents et discussions annexes dans
+
+Où un clic ouvre un sous-agent, une discussion annexe ou un fil d’un environnement associé. Ctrl-clic ou un clic du milieu l’ouvre plutôt dans la vue principale.
+
+Panneau latéral
+Liens de fichiers
+Ouvrir les liens de fichiers dans
+
+Où s’ouvre un fichier quand vous cliquez dessus dans la discussion. La boîte de dialogue laisse le panneau latéral tel quel.
+
+Boîte de dialogue
+Ouverture des fils
+Ouvrir les fils à votre dernier message
+
+Affiche votre dernier message en haut avec la réponse en dessous, au lieu d’aller directement à la fin.
+
+Activité
+Appels d’outils dans la discussion
+
+Masque les commandes, modifications et recherches lancées par les agents. Masquer les réussis garde les échecs. Zen n’affiche que les réponses finales. Les approbations, questions et erreurs s’affichent toujours.
+
+Tout afficher
+Lecteur d’écran
+Annonces du lecteur d’écran
+
+Ce que le lecteur d’écran annonce du fil ouvert : le début d’un tour, quand il a besoin de vous, et sa fin. Statut et messages ajoute ce que l’agent écrit avant son dernier message. Tout ajoute chaque étape.
+
+Statut uniquement
+Titre de fenêtre pour le lecteur d’écran
+
+Commence le titre de la fenêtre par le statut du fil, comme Approbation requise, et par son nom, pour que les lecteurs d’écran les lisent en premier quand vous changez d’app. Les barres des tâches, les écrans partagés et les outils de suivi du temps le voient aussi.

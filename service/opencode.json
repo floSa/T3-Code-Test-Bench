@@ -1,0 +1,37 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "local/chat",
+  "share": "disabled",
+  "autoupdate": false,
+  "policies": [
+    {
+      "action": "provider.use",
+      "resource": "*",
+      "effect": "deny"
+    },
+    {
+      "action": "provider.use",
+      "resource": "local",
+      "effect": "allow"
+    }
+  ],
+  "providers": {
+    "local": {
+      "name": "Modèle local",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "{env:LLM_CENTRAL_URL}",
+        "apiKey": "{env:LLM_CENTRAL_KEY}"
+      },
+      "models": {
+        "chat": {
+          "name": "chat local",
+          "limit": {
+            "context": 16384,
+            "output": 4096
+          }
+        }
+      }
+    }
+  }
+}

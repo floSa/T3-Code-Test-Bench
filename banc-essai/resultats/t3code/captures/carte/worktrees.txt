@@ -1,0 +1,76 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Worktrees
+
+Paramètres appliqués à
+Tous les projets
+sur
+Tous les environnements
+
+Création
+Emplacement des worktrees
+
+Dossier où les nouveaux worktrees sont créés, sur n’importe quel disque, comme D:\worktrees ou ~/worktrees. Les worktrees existants restent où ils sont. Laissez vide pour utiliser le dossier T3 home.
+
+Partir du remote
+
+Utilise le dernier commit de la branche distante suivie par la branche de base, même si son nom diffère. Sinon, utilise la branche du même nom sur origin. Utilise votre branche locale si cette branche distante n’existe pas.
+
+Avancé
+Branches
+Nommage des branches de worktree
+
+Choisissez comment les branches des nouveaux worktrees sont nommées à partir de votre premier message.
+
+Préfixe fixe
+Préfixe de branche
+
+Par exemple, t3 ou t3/ donne t3/add-search. Laissez vide pour ne pas utiliser de préfixe.
+
+Nettoyage
+Supprimer les worktrees des fils supprimés
+
+Supprime les worktrees inutilisés quand des fils actifs ou archivés sont supprimés. Les worktrees avec des modifications locales sont conservés.
+
+Supprimer les worktrees fusionnés
+
+Supprime les worktrees dont la pull request est fusionnée et dont les commits sont inclus dans la branche par défaut.
+
+Supprimer les worktrees inactifs
+
+Supprime les worktrees dont les fils sont inactifs depuis ce nombre de jours. Les branches et l’historique des fils sont conservés.
+
+Désactivé
+Avancé
