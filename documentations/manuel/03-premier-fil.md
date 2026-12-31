@@ -13,7 +13,7 @@ Les captures de ce chapitre ont été faites avec un **faux modèle**, un petit 
 ## Demander
 
 **Étape 1. Écrire la demande**
-*Où* : page « Nouveau fil ».
+*Où* : page « Nouveau fil ». Elle s'ouvre à la fin du chapitre 02 ; ensuite, elle s'ouvre avec l'icône au crayon, en haut de la liste de gauche.
 Écrire `Corrige l'erreur de panier.py, puis lance les tests.` Vérifier que « Supervisé » est affiché, puis envoyer.
 
 ![nouveau fil](../img/03-premier-fil/01-nouveau-fil.png)
@@ -23,7 +23,7 @@ Les captures de ce chapitre ont été faites avec un **faux modèle**, un petit 
 |---|---|---|
 | 1 | zone de saisie | la demande |
 | 2 | « chat local » | agent et modèle qui répondront |
-| 3 | « Checkout actuel » | l'agent travaille directement dans le dossier du projet |
+| 3 | « Checkout actuel » | l'agent travaille directement dans le dossier du projet (« Checkout local » une fois le fil lancé) |
 | 4 | « Supervisé » | mode de permission de ce fil |
 | 5 | flèche | envoie la demande |
 
@@ -42,7 +42,7 @@ Lire la carte, puis cliquer sur « Approve ».
 |---|---|---|
 | 1 | « Approbation de modification de fichier » | nature de l'action |
 | 2 | « Decline » | refuse |
-| 3 | « Approve » | autorise cette fois |
+| 3 | « Approve » | autorise cette fois (« Approuver » avec d'autres agents) |
 | 4 | trois points | autres choix, dont l'autorisation pour toute la session |
 | 5 | « Approbation » | ce fil attend une réponse, visible même depuis un autre fil |
 
@@ -67,7 +67,7 @@ Lire la commande en entier, puis cliquer sur « Approve ».
 
 *Résultat* : les tests tournent.
 
-Pour refuser en expliquant pourquoi, écrire un message dans la zone de saisie : il refuse l'action et réoriente l'agent.
+Pour refuser en expliquant pourquoi, écrire un message dans la zone de saisie. L'envoi de ce message refuse l'action et donne la nouvelle consigne à l'agent.
 
 ## Relire
 
@@ -131,7 +131,13 @@ Ajouter d'autres remarques au besoin, puis envoyer.
 
 ## Ce que T3 Code n'a pas fait
 
-Le fichier est modifié sur le disque, mais **rien n'est enregistré dans git**. Pour annuler, utiliser git : `git checkout -- panier.py` dans le dossier du projet.
+Le fichier est modifié sur le disque, mais **aucun commit n'est ajouté à la branche**. Pour annuler le changement, dans un terminal de l'ordinateur :
+
+```bash
+docker exec essai-t3code git -C /projets/velo-boutique checkout -- panier.py
+```
+
+Cette commande efface aussi les changements plus anciens de ce fichier, s'ils n'étaient pas enregistrés. Elle ne retire pas un fichier nouveau.
 
 ---
 

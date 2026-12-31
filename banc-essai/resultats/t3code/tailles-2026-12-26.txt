@@ -1,0 +1,6 @@
+Claude Code, 16 outils                          34 demande(s), médiane  68510 caractères, environ 17127 jetons
+Claude Code, 2 outils                            6 demande(s), médiane  14450 caractères, environ  3612 jetons
+OpenCode, 12 outils                             79 demande(s), médiane  29129 caractères, environ  7282 jetons
+Pi, 4 outils                                     1 demande(s), médiane   5448 caractères, environ  1362 jetons
+Pi, 91 outils                                   41 demande(s), médiane  78119 caractères, environ 19529 jetons
+autre, sans outil (titre, branche)              11 demande(s), médiane   2082 caractères, environ   520 jetons

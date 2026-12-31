@@ -16,7 +16,7 @@ Une adresse d'appairage vaut donc un accès complet à l'ordinateur. Elle ne se 
 
 ## Autoriser un autre agent (MCP)
 
-T3 Code peut être utilisé par un agent lancé ailleurs, par exemple Claude Code dans un terminal. L'adresse à lui donner est `http://127.0.0.1:3773/mcp`. L'essai de ce manuel emploie un petit programme écrit pour l'occasion.
+T3 Code peut être utilisé par un agent lancé ailleurs, par exemple Claude Code dans un terminal. L'adresse à lui donner est `http://127.0.0.1:3773/mcp`. Pour Claude Code, la documentation officielle donne deux commandes, non essayées ici car elles écrivent dans ses réglages : `claude mcp add --transport http t3 http://127.0.0.1:3773/mcp`, puis `claude mcp login t3`. La seconde ouvre la page de l'étape 1. L'essai de ce manuel emploie un petit programme du dépôt à la place de Claude Code (`banc-essai/t3code/essai_mcp.py`).
 
 **Étape 1. Choisir ce que l'agent pourra faire**
 *Où* : page ouverte par l'agent dans le navigateur.
@@ -35,7 +35,7 @@ Coller un code (la partie qui suit `token=` dans l'adresse donnée par `service/
 
 > **Attention.** Dès que le code est collé, le choix passe tout seul de « Lecture seule » à « Auto ». Le remettre avant d'approuver.
 
-Trois refus ont été vérifiés : un agent en lecture seule ne peut pas lancer de fil ; un agent « Supervisé » ne peut pas en lancer un en « Accès complet » ; aucun agent extérieur ne peut approuver une action à la place d'une personne.
+Deux refus ont été vérifiés : un agent en lecture seule ne peut pas lancer de fil ; un agent « Supervisé » ne peut pas en lancer un en « Accès complet ». D'après l'éditeur, un agent extérieur ne peut pas non plus approuver une action à la place d'une personne.
 
 **Étape 2. Voir et retirer les accès**
 *Où* : paramètres, page « Partage et accès ».
@@ -49,7 +49,7 @@ Trois refus ont été vérifiés : un agent en lecture seule ne peut pas lancer 
 | 2 | « Déconnecter les autres clients » | retire tous les accès, sauf ce navigateur |
 | 3 | « Créer un lien » | nouvelle adresse d'appairage |
 | 4 | « Agent en lecture seule » | un accès donné |
-| 5 | « Accès réseau » | dans la cage, le port n'est ouvert que sur cet ordinateur. Ailleurs, le laisser coupé |
+| 5 | « Accès réseau » | actif ici, car la cage l'exige ; Docker n'ouvre le port que sur cet ordinateur. Dans une installation directe, le laisser coupé |
 
 *Résultat* : après « Déconnecter les autres clients », l'agent est refusé aussitôt.
 
@@ -59,7 +59,7 @@ Cette partie vient de la documentation officielle. Elle demande un téléphone, 
 
 | Chemin | Compte | Ce qui s'ouvre |
 |---|---|---|
-| **T3 Connect** | compte T3, gratuit jusqu'à 3 ordinateurs | un passage par internet, à travers le service de l'éditeur |
+| **T3 Connect** | compte T3, gratuit jusqu'à 3 ordinateurs | un passage par internet, à travers le service de l'éditeur, sauf si l'appareil joint l'ordinateur directement |
 | **Même réseau Wi-Fi** | aucun | le port de T3 Code devient visible de tout le réseau local |
 | **Tailscale** | compte Tailscale | un réseau privé entre ses appareils |
 

@@ -16,7 +16,7 @@ C'est la partie que l'application d'un seul fabricant ne propose pas. Deux geste
 ## Passer le fil à un autre agent
 
 **Étape 1. Choisir le nouvel agent**
-*Où* : fil ouvert, nom du modèle sous la zone de saisie.
+*Où* : fil ouvert, nom du modèle en bas à droite de la zone de saisie.
 Cliquer sur « chat local », puis sur l'icône de Pi, puis sur « chat local ».
 
 ![choix d'un autre agent](../img/06-changer-d-agent/01-changer-d-agent.png)
@@ -46,7 +46,7 @@ Cliquer sur « chat local », puis sur l'icône de Pi, puis sur « chat local »
 ## Déléguer une tâche
 
 **Étape 3. Demander la délégation**
-*Où* : nouveau fil, avec Pi.
+*Où* : nouveau fil (icône au crayon), avec Pi.
 Écrire `Délègue à OpenCode l'écriture d'une fiche.` L'agent prépare la tâche et demande l'autorisation.
 
 ![demande de délégation](../img/06-changer-d-agent/03-demande-de-delegation.png)
@@ -57,11 +57,13 @@ Cliquer sur « chat local », puis sur l'icône de Pi, puis sur « chat local »
 | 1 | « Approbation de commande » | texte exact de la tâche, agent visé, espace de travail à part |
 | 2 | « Approuver » | lance le second agent |
 
+Le faux modèle a choisi ici la tâche et le titre « Note du projet ». Ce fil enfant n'est pas le fil « Note de projet » du chapitre 05.
+
 *Résultat* : un fil enfant démarre.
 
 **Étape 4. Approuver pour l'agent enfant**
 *Où* : même fil.
-Les demandes de l'enfant remontent ici.
+Les demandes de l'enfant remontent ici. Le texte technique au milieu de la capture vient du faux modèle.
 
 ![tâche déléguée](../img/06-changer-d-agent/04-tache-deleguee.png)
 *Écran : le fil parent et son agent enfant.*
@@ -77,7 +79,7 @@ Les demandes de l'enfant remontent ici.
 
 ## Reprendre après une coupure
 
-Si T3 Code s'arrête brutalement pendant qu'un agent travaille, il relance le fil au redémarrage. Essai fait avec les trois agents : la réponse coupée est perdue, la demande est reprise et l'historique est intact.
+Si T3 Code s'arrête brutalement pendant qu'un agent travaille, il relance le fil au redémarrage. Essai fait avec les trois agents : la réponse coupée est perdue, le fil repart et garde ses messages. L'essai portait sur des fils d'une seule demande, avec le faux modèle. Après trois plantages de suite, T3 Code attend un message (documentation officielle).
 
 Une **approbation en attente** au moment de l'arrêt est annulée : le fil s'arrête sans rien exécuter. Renvoyer un message pour le relancer.
 
@@ -85,7 +87,7 @@ Une **approbation en attente** au moment de l'arrêt est annulée : le fil s'arr
 
 **Étape 5. Autoriser ou refuser la lecture**
 *Où* : icône en barres, en bas à gauche, ou touches Ctrl et U.
-Décocher les agents à ne pas lire, puis répondre.
+Couper l'interrupteur des agents à ne pas lire, puis répondre.
 
 ![autorisation de lire la consommation](../img/06-changer-d-agent/05-autoriser-la-lecture.png)
 *Écran : question posée à la première ouverture.*
@@ -94,7 +96,7 @@ Décocher les agents à ne pas lire, puis répondre.
 |---|---|---|
 | 1 | « Claude » | lit l'historique de toutes les sessions de l'ordinateur, et la connexion |
 | 2 | « Ne pas autoriser » | aucune lecture |
-| 3 | « Autoriser » | lit les agents cochés |
+| 3 | « Autoriser » | lit les agents dont l'interrupteur est actif |
 
 *Résultat* : trois onglets, « Coût », « Tokens » et « Limites ». Le coût est une estimation au tarif de l'API, pas la somme payée avec un abonnement.
 

@@ -8,12 +8,12 @@
 
 Deux agents dans le même dossier modifient les mêmes fichiers. Un **espace de travail git** (« worktree » à l'écran) règle le problème : c'est un second dossier du même dépôt, sur sa propre branche. Les changements d'un fil n'arrivent dans le projet qu'après une fusion.
 
-L'espace part du dernier commit. Les changements non enregistrés du projet n'y sont pas.
+L'espace part du dernier commit local. Si le projet a un dépôt distant, il part du dernier commit **distant** : les commits non envoyés n'y sont pas (réglage « Partir du remote », page « Worktrees »). Les changements non enregistrés n'y sont jamais.
 
 ## Lancer un second fil à part
 
 **Étape 1. Choisir l'espace de travail**
-*Où* : page « Nouveau fil », panneau de droite, ligne « Checkout actuel ».
+*Où* : page « Nouveau fil » (icône au crayon), panneau de droite, ligne « Checkout actuel ».
 Cliquer sur la ligne, puis sur « Nouveau worktree ».
 
 ![choix de l'espace de travail](../img/05-plusieurs-fils/01-choisir-l-espace.png)
@@ -53,16 +53,20 @@ Cliquer sur la ligne.
 | 1 | « Modifications » | comparaison avec la branche « main » |
 | 2 | « NOTES.md » | fichier nouveau, présent dans ce fil seulement |
 
-*Résultat* : `NOTES.md` n'existe pas dans le dossier du projet.
+*Résultat* : `NOTES.md` n'existe pas encore dans le dossier du projet.
 
 ## Ramener le travail dans le projet
 
-T3 Code sait enregistrer, envoyer et ouvrir une demande de fusion sur un hébergeur git. Cette partie demande un compte et n'a pas été essayée. En local, deux commandes suffisent, dans un terminal :
+T3 Code sait enregistrer, envoyer et ouvrir une demande de fusion sur un hébergeur git. Cette partie demande un compte et n'a pas été essayée. En local, quatre commandes suffisent, dans un terminal de l'ordinateur. La première donne le dossier et la branche de chaque fil ; remplacer `DOSSIER` par le dossier affiché, et la branche si son nom diffère.
 
 ```bash
-git -C <dossier du fil> add -A && git -C <dossier du fil> commit -m "Note de projet"
-git -C <dossier du projet> merge t3/note-de-projet
+docker exec essai-t3code git -C /projets/velo-boutique worktree list
+docker exec essai-t3code git -C DOSSIER add -A
+docker exec essai-t3code git -C DOSSIER commit -m "Note de projet"
+docker exec essai-t3code git -C /projets/velo-boutique merge t3/note-de-projet
 ```
+
+*Résultat* : `NOTES.md` est dans le dossier du projet.
 
 ## Ranger
 
@@ -71,7 +75,7 @@ git -C <dossier du projet> merge t3/note-de-projet
 
 ## Ce que cela coûte
 
-- Un agent ouvert garde un programme en mémoire. Avec un modèle local, les demandes se suivent au lieu d'avancer ensemble.
+- Un agent actif ou en attente occupe de la mémoire ; T3 Code le ferme après quelques minutes sans activité. Avec un modèle local, les demandes se suivent au lieu d'avancer ensemble.
 - Chaque nouveau fil demande un titre, et parfois un nom de branche, au modèle des titres.
 
 ---

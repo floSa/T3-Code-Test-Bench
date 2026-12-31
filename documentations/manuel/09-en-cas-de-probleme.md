@@ -21,10 +21,10 @@
 |---|---|---|
 | « Non installé » dans « Fournisseurs » | programme de l'agent introuvable | installer l'agent, ou donner son chemin à la ligne « Commande » |
 | « Not signed in » pour Claude Code | connexion absente ou expirée | dans un terminal : `claude auth login` |
-| Claude Code connecté au terminal, mais pas dans T3 Code | T3 Code lancé depuis l'application Claude : il hérite de ses variables internes | le lancer depuis un terminal ordinaire ; `service/avec-claude.sh` retire ces variables |
+| Claude Code connecté au terminal, mais pas dans T3 Code | T3 Code lancé depuis l'application Claude : il peut hériter de ses variables internes | le lancer depuis un terminal ordinaire ; `service/avec-claude.sh` retire ces variables |
 | « Prompt is too long » dès le premier message | modèle local avec une mémoire trop petite pour cet agent | prendre OpenCode, ou un modèle avec plus de contexte (chapitre 07) |
 | Des modèles gratuits en ligne apparaissent dans OpenCode | c'est son réglage d'origine | dans la cage, la configuration ne permet que le modèle local |
-| « Could not rename the worktree branch » | le modèle des titres n'a pas répondu au format attendu | sans gravité : la branche garde un nom technique |
+| « Could not rename the worktree branch » | nom non généré par le modèle des titres, ou refusé par git ; le détail suit le message | sans gravité : la branche garde un nom technique |
 
 ## Pendant le travail
 
@@ -32,8 +32,8 @@
 |---|---|---|
 | Un fil reste sur « Travaille depuis… » sans rien demander | un autre fil attend une approbation sur le même fichier | répondre à l'autre fil |
 | Fil arrêté après un redémarrage | une approbation était en attente | renvoyer un message |
-| L'agent a agi sans rien demander | fil en « Accès complet » | l'arrêter avec le bouton rouge, relire « Modifications », régler le mode (chapitre 02, étape 7) |
-| Un changement est mauvais | rien n'est enregistré dans git par T3 Code | `git checkout -- <fichier>` |
+| L'agent a agi sans rien demander | fil en « Accès complet » | l'arrêter avec le bouton rouge, relire « Modifications ». Changer le mode de ce fil (chapitre 04), puis celui des prochains (chapitre 02, étape 7) |
+| Un changement est mauvais | aucun commit n'a été fait | commande à la fin du chapitre 03 |
 
 ## Tout remettre à zéro
 

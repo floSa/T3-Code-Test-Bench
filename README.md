@@ -1,71 +1,78 @@
-# T3 Code — service, banc d'essai et manuel utilisateur
+# T3 Code : service, banc d'essai et manuel utilisateur
 
-**(Une phrase en gras : ce que fait l'outil.)** Ce dépôt contient le service (`service/`, pour lancer T3 Code sous Docker), le banc d'essai (`banc-essai/`) et la documentation avec le manuel utilisateur (`documentations/`).
+**T3 Code est une fenêtre commune pour plusieurs agents de code (Claude Code, Codex, OpenCode, Pi…).** Ce dépôt l'installe dans une cage, mesure ce qu'il fait vraiment et répond à une question : que gagne une personne qui utilise déjà l'application Claude ?
+
+> T3 Code change chaque jour. Tout ce qui suit vaut pour la **version 0.1.18**, essayée le **26 décembre 2026**.
+
+## Faut-il l'utiliser ?
+
+**Non, pour qui n'utilise que Claude.** L'application Claude fait déjà l'essentiel : sessions en parallèle, copie du projet par session, relecture des changements, modes de permission, suivi au téléphone.
+
+**Oui, dans un cas précis** : employer plusieurs marques d'agents, ou un agent sur modèle local à côté de Claude, et vouloir passer un travail de l'un à l'autre dans une seule liste.
+
+| | Application Claude | T3 Code | Terminal |
+|---|---|---|---|
+| Agents | Claude seulement | une dizaine de marques, dont Claude Code | tous, un par fenêtre |
+| Modèle local | non prévu | oui, à travers OpenCode ou Pi ; MODELE_LOCAL | oui, à travers OpenCode ou Pi |
+| Plusieurs tâches à la fois | oui | oui | oui, à organiser soi-même |
+| Copie du projet par tâche (git worktree) | oui, à activer | oui, à activer | à la main |
+| Relire et commenter les changements | oui | oui | avec un autre outil |
+| Passer un fil d'un agent à un autre | non | **oui** | non |
+| Reprise seule après un redémarrage | à la réouverture de la session | **oui** | à la main |
+| Téléphone | oui, avec l'abonnement | oui, avec T3 Connect ou un réseau privé (non essayé) | non |
+| Réglage de départ | selon le mode choisi | **accès complet : l'agent agit sans demander** | l'agent demande |
+| Télémétrie de l'éditeur | selon ses réglages | active au départ, se coupe | celle de l'agent |
+| Coût | abonnement Claude | gratuit, plus l'abonnement ou le modèle de chaque agent | idem |
+| À entretenir | rien ou presque | une couche de plus, qui change chaque jour | chaque agent |
+
+Colonne « Application Claude » : d'après sa documentation officielle, pas d'après un essai. Colonne « T3 Code » : essais de ce dépôt, sauf mention.
+
+**À savoir avant tout** : Claude Code n'a pas pu être essayé avec un vrai modèle Claude dans T3 Code, car il n'était plus connecté sur la machine d'essai. Sa mécanique (approbations, reprise, modes) a été vérifiée avec un faux modèle.
+
+## Lire
+
+Commencer par le **[manuel](documentations/README.md)**. Chapitre décisif pour la sécurité : [ce que chaque mode de permission laisse faire](documentations/manuel/04-permissions.md).
 
 ![Docker](https://img.shields.io/badge/docker-compose-2496ED)
 ![T3 Code](https://img.shields.io/badge/t3code-0.1.18-informational)
 ![Licence](https://img.shields.io/badge/licence-MIT-green)
 
-(Bandeau limité aux briques réellement utilisées, versions lues dans le projet.)
-
 ```text
 T3-Code-Test-Bench/
-├── README.md
-├── LICENSE
-│
-├── service/                 lancer T3 Code (Docker)
-│   ├── installer.sh         première installation
-│   ├── demarrer.sh
-│   ├── arreter.sh
-│   └── …                    état, sauvegarde, restauration
-│
-├── banc-essai/              rejouer les tests
-│   ├── communs/             outils partagés : captures, vérification, versions, mesures
-│   ├── t3code/            scripts du banc et des captures propres à T3 Code
-│   ├── exemples/            appels à l'API ou à la ligne de commande, avec leurs sorties vérifiées
-│   └── resultats/           mesures et preuves brutes
-│
-└── documentations/          lire
-    ├── README.md            sommaire du manuel
-    ├── manuel/              le guide, chapitre par chapitre
-    ├── annexes/             évaluation, matériel, API, exploitation
-    ├── img/                 captures d'écran
-    ├── fiche-technique.md   architecture, réglages, versions, licences
-    ├── rapport.md           bilan
-    └── journal.md           avancement
+├── service/            installer, démarrer, arrêter, sauvegarder, restaurer
+├── banc-essai/
+│   ├── exemples/       ligne de commande et accès limité, sorties vérifiées
+│   ├── t3code/         essais, faux modèle, captures d'écran
+│   ├── communs/        outils partagés
+│   └── resultats/      résultats bruts
+└── documentations/
+    ├── manuel/         10 chapitres
+    ├── annexes/        mesures, matériel, automatisation, sécurité, réseau, essais
+    └── img/            captures annotées
 ```
 
-Les fichiers locaux, ignorés par git, restent à la racine : `donnees/` (volumes et identifiants).
+## Lancer
 
-## Lancer le service
-
-Prérequis : Docker, (autres prérequis).
+Il faut Docker et un modèle local au format OpenAI.
 
 ```bash
-cd service
-./installer.sh     # première fois seulement
-./demarrer.sh
-./arreter.sh
+cp service/.env.example service/.env      # puis remplir l'adresse et la clé du modèle
+service/installer.sh
+service/lien.sh                           # adresse à ouvrir dans le navigateur, valable une fois
 ```
 
-## Rejouer le banc
-
-Le service doit tourner.
-
-```bash
-uv run python banc-essai/t3code/banc.py --etiquette defaut
-```
-
-## Lire la documentation
-
-| Besoin | Page |
-|---|---|
-| Utiliser T3 Code pas à pas | [Manuel](documentations/README.md) |
-| Installer | [Chapitre 02](documentations/manuel/02-installer-t3code.md) |
-| Résultats détaillés du banc | [Annexe A1](documentations/annexes/A1-evaluation.md) |
-| Architecture, réglages, versions, licences | [Fiche technique](documentations/fiche-technique.md) |
-| Bilan | [Rapport](documentations/rapport.md) |
+L'adresse n'est accessible que depuis la machine. Suite : [chapitre 02](documentations/manuel/02-installer-t3-code.md).
 
 ## Résultats
 
-(Tableau court des mesures du banc, repris des résultats bruts ; renvoi vers l'annexe A1 et l'annexe A6.)
+| Question | Réponse mesurée |
+|---|---|
+| Ce qui sort sur le réseau, réglages d'origine | télémétrie vers `ingest.t3.codes`, et `raw.githubusercontent.com` |
+| Après les réglages du manuel, au repos | rien |
+| Accès sans droit | refusé, 8 vérifications sur 8 |
+| « Supervisé » protège-t-il les fichiers ? | pas la lecture : Pi lit hors du projet et le fichier `.env` sans demander |
+| Coupure en plein travail | les fils des trois agents repartent seuls |
+| Modèle local | MODELE_LOCAL_RESULTAT |
+| Mémoire, disque | 310 à 530 Mo au repos ; 519 Mo sur disque |
+
+Détail : [annexe A1](documentations/annexes/A1-evaluation.md). Bilan : [rapport](documentations/rapport.md). Versions : [fiche technique](documentations/fiche-technique.md). Rejouer : [banc d'essai](banc-essai/README.md).

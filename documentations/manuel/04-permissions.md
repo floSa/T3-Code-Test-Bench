@@ -11,7 +11,7 @@ Le mode de permission dit **quand l'agent doit demander**. Ce n'est pas une barr
 ## Changer le mode d'un fil
 
 **Étape 1. Ouvrir le choix**
-*Où* : page « Nouveau fil », sous la zone de saisie.
+*Où* : page « Nouveau fil » (icône au crayon, en haut de la liste de gauche), sous la zone de saisie.
 Cliquer sur « Supervisé », puis sur une des quatre icônes.
 
 ![choix du mode de permission](../img/04-permissions/01-changer-de-mode.png)
@@ -22,9 +22,9 @@ Cliquer sur « Supervisé », puis sur une des quatre icônes.
 | 1 | cadenas | « Supervisé » : demande avant les commandes et les modifications |
 | 2 | crayon | « Accepter les modifications automatiquement » : ne demande plus pour écrire dans un fichier |
 | 3 | bouclier | « Auto » : l'agent trie lui-même ; il demande pour ce qu'il juge risqué |
-| 4 | bouclier barré | « Accès complet » : ne demande rien |
+| 4 | bouclier barré | « Accès complet » : T3 Code ne demande rien |
 
-*Résultat* : le mode vaut pour ce fil seulement. Le mode de départ se règle au chapitre 02, étape 7.
+*Résultat* : le mode vaut pour ce fil seulement. Dans un fil déjà ouvert, le mode se trouve en bas de la fenêtre de choix du modèle. Le mode de départ se règle au chapitre 02, étape 7.
 
 ## Ce qui passe sans demander
 
@@ -59,16 +59,16 @@ Chaque case vient d'un essai : l'agent a tenté l'action, et T3 Code a posé la 
 
 - Pour OpenCode, « Auto » se comporte comme « Supervisé ».
 - Pi n'a pas de mode « Auto » : T3 Code applique à la place « Accepter les modifications automatiquement ».
-- Pour Claude Code, le contrôle automatique demande un vrai modèle Claude. Avec un autre modèle, la commande est refusée.
+- Pour Claude Code, le contrôle automatique demande un vrai modèle Claude. Avec le faux modèle de l'essai, la commande a été refusée.
 
-« Accès complet » n'a pas été essayé, par prudence. D'après la documentation officielle, commandes et modifications partent sans question.
+« Accès complet » n'a pas été essayé, par prudence. D'après la documentation officielle, commandes et modifications partent sans question de T3 Code ; les réglages propres à l'agent peuvent encore bloquer.
 
 ## Ce qu'il faut en retenir
 
 1. **Même en « Supervisé », Pi lit n'importe quel fichier du compte sans demander**, clés et mots de passe compris. Ce qui est lu part vers le modèle.
 2. Claude Code lit le `.env` du projet sans demander. Le protéger par une règle dans ses propres réglages, ou ne pas y laisser de vraie clé.
 3. La seule vraie barrière est de ne pas mettre le fichier à portée : cage Docker, autre compte, autre machine.
-4. « Accès complet » se réserve à une cage sans secret, sur un projet que git permet de restaurer.
+4. « Accès complet » se réserve à une cage sans secret important, sur un projet que git permet de restaurer.
 
 ---
 

@@ -10,11 +10,11 @@ Deux installations sont possibles.
 
 | | Dans une cage (ce chapitre) | Directement sur la machine |
 |---|---|---|
-| Ce que les agents peuvent atteindre | le projet d'essai seulement | tous les fichiers du compte |
+| Fichiers à portée des agents | ceux de la cage : projet d'essai, données de T3 Code, clé du modèle local | tous les fichiers du compte |
 | Agents | ceux de la cage | ceux déjà installés et connectés |
 | Pour qui | découvrir, essayer un modèle local | piloter Claude Code avec son abonnement (chapitre 07) |
 
-La **cage** est un conteneur Docker. Elle contient T3 Code, OpenCode, Pi et un petit projet d'essai, `velo-boutique`. Dans tout le manuel, les commandes se lancent depuis le dossier du dépôt.
+La **cage** est un conteneur Docker. Elle contient T3 Code, OpenCode, Pi et un petit projet d'essai, `velo-boutique`. Elle garde un accès à internet. Dans tout le manuel, les commandes se lancent depuis le dossier du dépôt.
 
 ## Installer
 
@@ -82,7 +82,7 @@ Cliquer sur la ligne, puis sur « Turn on » pour OpenCode et pour Pi. Ne pas cl
 | 6 | « Start » | termine l'accueil |
 | 7 | « Telemetry is off » | rappel : la télémétrie est coupée |
 
-Selon la machine, Claude peut afficher « Set up » au lieu de « Ready » : sans conséquence pour la suite.
+Sur la capture, Claude est « Ready » parce qu'un faux modèle lui répond ; « Opus 5.6 », affiché plus loin, ne désigne aucun abonnement. Dans une cage ordinaire, Claude affiche « Set up » : sans conséquence pour la suite.
 
 *Résultat* : OpenCode et Pi passent à « Ready », puis une page vide demande un projet.
 
@@ -130,7 +130,7 @@ Cliquer sur le modèle affiché, puis sur l'icône d'OpenCode, puis sur « chat 
 
 **Étape 9. Choisir qui écrit les titres**
 *Où* : même page, plus bas, partie « Génération de texte ».
-T3 Code demande à un modèle d'écrire le titre des fils et le nom des branches. Sans réglage, il prend un agent disponible, par exemple Claude Haiku si Claude Code est prêt, ce qui consomme son abonnement. Cliquer sur le modèle affiché et choisir « chat local ». Couper aussi « Suggérer le prochain prompt », qui ajoute une demande après chaque réponse.
+T3 Code demande à un modèle d'écrire le titre des fils et le nom des branches. Le modèle affiché au départ peut être indisponible (« gpt-6-luna » sur la capture) ; T3 Code se rabat alors sur un autre agent, par exemple Claude Haiku, ce qui consomme l'abonnement. Cliquer sur le modèle affiché et choisir « chat local ». Couper aussi « Suggérer le prochain prompt », qui ajoute une demande après chaque réponse.
 
 ![modèle des titres et suggestions](../img/02-installer/06-textes-annexes.png)
 *Écran : partie « Génération de texte ».*
@@ -144,7 +144,7 @@ T3 Code demande à un modèle d'écrire le titre des fils et le nom des branches
 *Résultat* : plus aucun texte annexe ne part vers un modèle en ligne.
 
 **Étape 10. Couper la recherche de mises à jour**
-*Où* : paramètres, page « Maintenance ».
+*Où* : paramètres, page « Maintenance », tout en bas de la liste de gauche (la faire défiler).
 Couper « Vérification des mises à jour des fournisseurs ».
 
 ![page de maintenance](../img/02-installer/09-mises-a-jour.png)
@@ -155,10 +155,10 @@ Couper « Vérification des mises à jour des fournisseurs ».
 | 1 | « Vérification des mises à jour des fournisseurs » | coupée : T3 Code n'interroge plus les sites des agents |
 | 2 | « Poursuivre les fils après un redémarrage » | un fil interrompu repart seul |
 
-*Résultat* : avec la télémétrie coupée et ce réglage, aucun serveur extérieur n'a été contacté pendant une minute de mesure au repos. Le premier démarrage, lui, interroge encore quelques sites (détail : [annexe A5](../annexes/A5-fonctionnement-interne.md#ce-qui-sort-sur-le-réseau)). En contrepartie, les nouvelles versions des agents sont à surveiller à la main.
+*Résultat* : avec la télémétrie coupée et ce réglage, la cage n'a contacté aucun serveur extérieur pendant une minute de mesure au repos. Le premier démarrage et la page « Utilisation » contactent encore quelques sites (détail : [annexe A5](../annexes/A5-fonctionnement-interne.md#ce-qui-sort-sur-le-réseau)). En contrepartie, les nouvelles versions des agents sont à surveiller à la main.
 
 **Étape 11. Ajouter le projet**
-*Où* : page principale, bouton « Ajouter un projet ».
+*Où* : fermer les paramètres avec la croix en haut à droite, puis bouton « Ajouter un projet ».
 Choisir « Dossier local ».
 
 ![choix de la source du projet](../img/02-installer/07-ajouter-un-projet.png)
@@ -192,7 +192,7 @@ Choisir « Dossier local ».
 | Redémarrer | `service/demarrer.sh` |
 | Voir si tout tourne | `service/etat.sh` |
 | Sauvegarder | `service/sauvegarder.sh` |
-| Tout supprimer, fils compris | `banc-essai/communs/nettoyer.sh` |
+| Supprimer la cage et ses fils (répondre « oui ») ; l'image et les téléchargements restent | `banc-essai/communs/nettoyer.sh` |
 
 Le navigateur reste connecté après un redémarrage. Une session inutilisée pendant 30 jours expire : demander alors une nouvelle adresse avec `service/lien.sh`.
 

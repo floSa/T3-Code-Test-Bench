@@ -28,21 +28,21 @@ Il est gratuit et son code est ouvert (licence MIT). Aucun compte T3 n'est deman
 | Fonction | Apport |
 |---|---|
 | Plusieurs marques d'agents dans la même liste | seule façon simple de suivre ensemble Claude Code, Codex et un agent sur modèle local |
-| Changer d'agent au milieu d'un fil | le nouvel agent reçoit un résumé de la conversation |
+| Changer d'agent au milieu d'un fil | le nouvel agent reçoit la conversation, raccourcie si elle est longue |
 | Faire travailler un agent pour un autre | par exemple, un agent délègue une petite tâche à un modèle local |
-| Reprise après une coupure | un fil interrompu repart seul au redémarrage |
+| Reprise après une coupure | un fil interrompu repart seul quand T3 Code redémarre |
 | Être commandé par un autre agent | un programme extérieur peut lire ou lancer des fils, avec un droit choisi |
 
 ## Ce qu'il n'apporte pas à qui utilise déjà l'application Claude
 
-L'application Claude sait déjà lancer plusieurs sessions en parallèle, donner à chacune sa copie du projet, relire et commenter les changements, choisir un mode de permission et suivre une session depuis le téléphone. **Pour Claude seul, T3 Code n'ajoute rien d'important**, et il ajoute une couche à installer, à mettre à jour et à protéger.
+L'application Claude sait déjà lancer plusieurs sessions en parallèle, donner à chacune sa copie du projet, relire et commenter les changements, choisir un mode de permission et suivre une session depuis le téléphone. **Pour Claude seul, avec un abonnement, l'apport se limite à la reprise automatique et au pilotage par un autre agent.** En échange, T3 Code ajoute une couche à installer, à mettre à jour et à protéger.
 
 ## Quatre points à connaître avant d'installer
 
 1. **Un nouveau fil démarre en « Accès complet ».** L'agent agit alors sans rien demander. Le chapitre 02 change ce réglage avant le premier fil.
 2. **La télémétrie est active au départ.** Le chapitre 02 la coupe.
 3. **Une personne connectée à T3 Code commande l'ordinateur**, avec les droits du compte qui l'a lancé. Le lien de connexion se protège comme un mot de passe.
-4. **Le logiciel change chaque jour.** Une version de travail sort toutes les nuits. Ce manuel décrit une seule version, la 0.1.18 ; un bouton peut avoir changé de place depuis.
+4. **Le logiciel change chaque jour.** Une version de travail sort chaque nuit, parfois plusieurs fois par jour. Ce manuel décrit une seule version, la 0.1.18 ; un bouton peut avoir changé de place depuis.
 
 ## Choisir son chapitre
 
