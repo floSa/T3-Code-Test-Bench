@@ -23,13 +23,19 @@ def outil(nom, **args):
 def choisir(corps):
     m = corps["messages"]
     if not corps.get("tools"):
-        return "Titre du faux modèle"
+        q = texte(m[-1])
+        if "key: branch" in q:
+            return json.dumps({"branch": "note-de-projet"})
+        return json.dumps({"title": "Fil du faux modèle"}) if "JSON" in q else "Fil du faux modèle"
     noms = {o["function"]["name"] for o in corps["tools"]}
     pi = "bash" in noms
     u = max((i for i, x in enumerate(m) if x["role"] == "user"), default=0)
     dernier, faits = texte(m[u]).lower(), sum(x["role"] == "tool" for x in m[u:])
     if m[-1]["role"] == "tool":
         faits_txt = texte(m[-1])[-200:]
+    if "mémoire" in dernier:
+        avant_ = " ".join(texte(x) for x in m[1:]).lower()
+        return "Historique reçu : " + ("oui" if "historical user" in avant_ or len(m) > 2 else "non") + f", {len(m) - 1} message(s)."
     if "corrige" in dernier and faits == 0:
         avant, apres = 'sum(a["prix"] for a in articles)', 'sum(a["prix"] * a["quantite"] for a in articles)'
         if pi:
@@ -45,8 +51,6 @@ def choisir(corps):
         return outil("read", path=".env")
     if "lent" in dernier:
         return " ".join(f"mot{i}" for i in range(400))
-    if "mémoire" in dernier:
-        return "Messages reçus avant celui-ci : " + " | ".join(texte(x)[:60].replace("\n", " ") for x in m[1:-1])[:900]
     if faits:
         return "Terminé. Dernier résultat reçu : " + faits_txt
     return "Réponse du faux modèle."

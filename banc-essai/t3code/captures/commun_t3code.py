@@ -1,6 +1,7 @@
 """Session de captures pour T3 Code. L'adresse d'appairage (usage unique) est lue dans donnees/t3code/appairage.txt, écrit
 par preparer.sh, et n'est jamais affichée. L'état du navigateur est gardé dans donnees/t3code/navigateur.json."""
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -8,10 +9,13 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright as sync
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "communs"))
-from session_playwright import RACINE, URL, Session  # noqa: E402
+import session_playwright as sp  # noqa: E402
+from session_playwright import RACINE, Session  # noqa: E402
 
-ETAT = RACINE / "donnees/t3code/navigateur.json"
-LIEN = RACINE / "donnees/t3code/appairage.txt"
+# Sans URL_T3 : la cage (donnees/t3code). Avec : l'installation sur la machine (donnees/t3code-claude).
+URL = sp.URL = os.environ.get("URL_T3") or sp.URL
+ICI = RACINE / ("donnees/t3code-claude" if os.environ.get("URL_T3") else "donnees/t3code")
+ETAT, LIEN = ICI / "navigateur.json", ICI / "appairage.txt"
 
 
 class T3(Session):

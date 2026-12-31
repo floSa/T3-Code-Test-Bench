@@ -15,6 +15,6 @@ if [ ! -d donnees/playwright/site/playwright ]; then
   docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD/donnees/playwright:/pw" "$IMAGE_PLAYWRIGHT" \
     pip install -q --target /pw/site "playwright==$VERSION_PW"
 fi
-docker run --rm --name "${PREFIXE}-captures" --network container:essai-t3code --user "$(id -u):$(id -g)" -e HOME=/tmp \
+docker run --rm --name "essai-t3code-captures${SUFFIXE:-}" --network "${RESEAU_CAPTURES:-container:essai-t3code}" -e URL_T3 --user "$(id -u):$(id -g)" -e HOME=/tmp \
   -e PYTHONPATH=/pw/site:/depot/banc-essai/communs -v "$PWD/donnees/playwright:/pw" -v "$PWD:/depot" -w /depot \
   "$IMAGE_PLAYWRIGHT" python "$@"

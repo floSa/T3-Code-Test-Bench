@@ -1,0 +1,31 @@
+== installation sur la machine, 2026-12-26
+t3-0.1.18-linux-x64.tar.gz: OK
+projet d'essai créé
+Attention : Claude Code n'est pas connecté sur cette machine (commande : claude auth login).
+T3 Code répond sur http://127.0.0.1:3774. Pour y entrer : service/avec-claude.sh lien
+durée : 6.41 s
+en marche
+    PID   RSS     ELAPSED COMMAND
+1085189 356312      00:18 t3
+1085190  2420       00:18 sed
+1085264 61996       00:17 t3
+LISTEN 0      511         127.0.0.1:3774       0.0.0.0:*          
+== traces du code d'appairage dans le journal (attendu : masqué)
+Token: (masqué)
+== disque
+519M	t3code-claude/programme
+6.6M	t3code-claude/t3
+== hors du dossier : ~/.t3 ?
+ls: cannot access '~/.t3': No such file or directory
+== serveurs contactés, relevé instantané
+aucun
+T3 Code arrêté
+== processus restants
+  app-t3code-agents.slice                                                                                                                                                      loaded    active   active    Slice /app/t3code/agents
+  app-t3code.slice                                                                                                                                                             loaded    active   active    Slice /app/t3code
+déjà arrêté
+supprimé : donnees/t3code-claude/
+ls: cannot access 'donnees/t3code-claude': No such file or directory
+== réglages de Claude Code inchangés
+identiques
+aucun nouveau dossier de session
