@@ -1,0 +1,44 @@
+Code
+VB
+velo-boutique
+maintenant
+Clore
+Fil d'essai
+machine-essai WSL
+Clos
+0
+VB
+velo-boutique
+/
+Fil d'essai
+Terminé
+Vous
+
+Corrige l'erreur de panier.py, puis lance les tests.
+
+10:12
+
+A travaillé pendant 6 s
+10:12
+T3 Code
+
+Le total multiplie maintenant le prix par la quantité. Les 2 tests passent. (faux modèle)
+
+10:12
+
+
+
+
+Demandez ce que vous voulez. @ fichiers, $ skills, / commandes
+chat local
+default
+machine-essai WSL
+Checkout local
+Ouvrir dans l’éditeur
+Ajouter un script de projet
+main
+Modifications
+Locales
++1
+-1
+Afficher ou masquer la barre latérale

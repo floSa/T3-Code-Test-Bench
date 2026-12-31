@@ -1,0 +1,42 @@
+Code
+VB
+velo-boutique
+maintenant
+Clore
+Fil d'essai
+machine-essai WSL
+Clos
+0
+VB
+velo-boutique
+/
+Nouveau fil
+Que devons-nous construire dans
+velo-boutique
+ ?
+
+ou commencer sans projet
+
+
+
+
+Demandez ce que vous voulez. @ fichiers, $ skills, / commandes
+chat local
+Default
+Checkout actuel
+main
+Supervisé
+machine-essai WSL
+Checkout actuel
+Ouvrir dans l’éditeur
+Ajouter un script de projet
+main
+Modifications
+Locales
++1
+-1
+Afficher ou masquer la barre latérale
+Espace de travail
+Check
+out actuel
+Nouveau worktree

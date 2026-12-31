@@ -16,10 +16,18 @@ services:
       T3CODE_TELEMETRY_ENABLED: "${TELEMETRIE:-false}"
       T3CODE_TELEMETRY_HOST: "${TELEMETRIE_HOTE:-https://ingest.t3.codes}"
       OPENCODE_DISABLE_AUTOUPDATE: "1"
+      # Claude Code sans compte : seul le modèle local lui répond, et rien d'autre ne sort
+      ANTHROPIC_MODEL: chat
+      ANTHROPIC_DEFAULT_HAIKU_MODEL: chat
+      CLAUDE_CODE_MAX_CONTEXT_TOKENS: ${CLAUDE_CONTEXTE:-200000}
+      CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC: "1"
+      DISABLE_AUTOUPDATER: "1"
     env_file: [{path: .env, required: false}]
     volumes:
       - ../donnees/t3code/home:/home/essai
       - ../donnees/t3code/projets:/projets
+      # le programme Claude Code de la machine, en lecture seule et sans ses identifiants (voir configurer.sh)
+      - ${CLAUDE_PROGRAMME:-/dev/null}:/opt/claude/claude:ro
     networks: [banc, llm-net]
     cap_drop: [ALL]
     security_opt: ["no-new-privileges:true"]

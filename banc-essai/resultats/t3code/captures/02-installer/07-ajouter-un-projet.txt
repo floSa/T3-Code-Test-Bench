@@ -1,0 +1,25 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Sur quoi travaille-t-on ?
+Ajoutez un projet, ou commencez sans.
+Ajouter un projet
+Démarrer sans projet
+Afficher ou masquer la barre latérale
+Sources
+Nouveau projet
+Créer un nouveau dépôt Git à partir d’un nom
+Dossier local
+Parcourir un dossier sur le disque
+URL Git
+Cloner depuis une URL distante
+Dépôt GitHub
+Cloner GitHub owner/repo
+Configuration requise
+Naviguer
+Enter
+Sélectionner
+Backspace
+Retour
+Esc
+Retour

@@ -1,0 +1,33 @@
+Code
+Connexion d’un agent
+Connecter Agent en lecture seule
+
+Cet agent veut utiliser les fils de tous les projets sur 127.0.0.1:3773.
+
+App
+Agent en lecture seule · nom défini par l’app
+L’accès est accordé à
+127.0.0.1:9999 sur l’ordinateur qui a ouvert cette page
+
+N’approuvez qu’une connexion que vous venez de lancer.
+
+Code de connexion
+
+Obtenez-en un via Utiliser T3 Code dans une autre app (MCP), Paramètres → Partage et accès, ou t3 auth pairing create sur cette machine.
+
+Ce qu’il peut faire
+Lecture seule
+Lire les projets et les fils. Ne peut rien démarrer, envoyer ni modifier.
+Supervisé
+Demander avant les commandes et les modifications de fichiers.
+Accepter les modifications automatiquement
+Approuver automatiquement les modifications, demander avant les autres actions.
+Auto
+Les fournisseurs compatibles approuvent les actions courantes ; les autres demandent toujours.
+Accès complet
+Autoriser les commandes et les modifications sans demander.
+
+Au-delà de la lecture seule, il peut démarrer, arrêter des fils et leur envoyer des messages, et aucun ne peut s’exécuter avec plus que le mode que vous choisissez.
+
+Approuver Lecture seule
+Refuser

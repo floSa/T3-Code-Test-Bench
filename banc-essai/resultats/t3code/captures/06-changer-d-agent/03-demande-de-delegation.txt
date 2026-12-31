@@ -1,0 +1,68 @@
+Code
+VB
+velo-boutique
+Approbation
+Clore
+Délègue à OpenCode l'écriture d'une fiche.
+Délègue à OpenCode l'écriture d'une fiche.
+Régénération du titre
+machine-essai WSL
+VB
+velo-boutique
+maintenant
+Clore
+Écris une note dans NOTES.md.
+Écris une note dans NOTES.md.
+Régénération du titre
+machine-essai WSL
+VB
+velo-boutique
+maintenant
+Clore
+Corrige l'erreur de panier.py, puis lance les test...
+machine-essai WSL
+Clos
+0
+VB
+velo-boutique
+/
+Délègue à OpenCode l'écriture d'une fiche.
+Approbation requise
+Vous
+
+Délègue à OpenCode l'écriture d'une fiche.
+
+10:09
+
+Travaille depuis 2 s
+Délégation d’une tâche enfant
+Délégation d’une tâche enfant
+Approbation de commande
+{
+  "task": "Écris une note dans NOTES.md.",
+  "title": "Note du projet",
+  "isolation": "worktree",
+  "target": {
+    "providerInstanceId": "opencode",
+    "model": "local/chat"
+  }
+}
+Faites défiler pour tout lire.
+Refuser
+Approuver
+
+
+
+
+Envoyez un message pour refuser et réorienter l’agent
+chat local
+machine-essai WSL
+Checkout local
+Ouvrir dans l’éditeur
+Ajouter un script de projet
+main
+Modifications
+Locales
++1
+-1
+Afficher ou masquer la barre latérale

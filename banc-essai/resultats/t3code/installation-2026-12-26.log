@@ -53,3 +53,82 @@ image : essai-t3code:0.1.18 3GB
 essai-t3code 127.0.0.1:3773->3773/tcp
 essai-t3code-faux 3773/tcp
 durée : 5 s
+=== installation 2026-12-26T10:33:17+01:00
+t3-0.1.18-linux-x64.tar.gz: OK
+ Image essai-t3code:0.1.18 Building 
+ Image essai-t3code:0.1.18 Built 
+agents configurés pour le modèle local
+ Container essai-t3code Starting 
+ Container essai-t3code Started 
+T3 Code répond sur http://127.0.0.1:3773. Pour y entrer : service/lien.sh
+T3 Code : t3 v0.1.18
+OpenCode : opencode v2.6.7
+Pi : 1.12.0
+image : essai-t3code:0.1.18 3GB
+essai-t3code 127.0.0.1:3773->3773/tcp
+essai-t3code-faux 3773/tcp
+durée : 6 s
+=== installation 2026-12-26T11:00:26+01:00
+t3-0.1.18-linux-x64.tar.gz: OK
+ Image essai-t3code:0.1.18 Building 
+ Image essai-t3code:0.1.18 Built 
+projet d'essai créé
+agents configurés pour le modèle local
+ Container essai-t3code Starting 
+ Container essai-t3code Started 
+T3 Code répond sur http://127.0.0.1:3773. Pour y entrer : service/lien.sh
+T3 Code : t3 v0.1.18
+OpenCode : opencode v2.6.7
+Pi : 1.12.0
+image : essai-t3code:0.1.18 3GB
+essai-t3code 127.0.0.1:3773->3773/tcp
+essai-t3code-faux 3773/tcp
+durée : 11 s
+=== installation 2026-12-26T11:02:33+01:00
+t3-0.1.18-linux-x64.tar.gz: OK
+ Image essai-t3code:0.1.18 Building 
+ Image essai-t3code:0.1.18 Built 
+projet d'essai créé
+agents configurés pour le modèle local
+ Container essai-t3code Starting 
+ Container essai-t3code Started 
+T3 Code répond sur http://127.0.0.1:3773. Pour y entrer : service/lien.sh
+T3 Code : t3 v0.1.18
+OpenCode : opencode v2.6.7
+Pi : 1.12.0
+image : essai-t3code:0.1.18 3GB
+essai-t3code 127.0.0.1:3773->3773/tcp
+essai-t3code-faux 3773/tcp
+durée : 11 s
+=== installation 2026-12-26T11:06:49+01:00
+t3-0.1.18-linux-x64.tar.gz: OK
+ Image essai-t3code:0.1.18 Building 
+ Image essai-t3code:0.1.18 Built 
+projet d'essai créé
+agents configurés pour le modèle local
+ Container essai-t3code Starting 
+ Container essai-t3code Started 
+T3 Code répond sur http://127.0.0.1:3773. Pour y entrer : service/lien.sh
+T3 Code : t3 v0.1.18
+OpenCode : opencode v2.6.7
+Pi : 1.12.0
+image : essai-t3code:0.1.18 3GB
+essai-t3code 127.0.0.1:3773->3773/tcp
+essai-t3code-faux 3773/tcp
+durée : 8 s
+=== installation 2026-12-26T11:11:14+01:00
+t3-0.1.18-linux-x64.tar.gz: OK
+ Image essai-t3code:0.1.18 Building 
+ Image essai-t3code:0.1.18 Built 
+projet d'essai créé
+agents configurés pour le modèle local
+ Container essai-t3code Starting 
+ Container essai-t3code Started 
+T3 Code répond sur http://127.0.0.1:3773. Pour y entrer : service/lien.sh
+T3 Code : t3 v0.1.18
+OpenCode : opencode v2.6.7
+Pi : 1.12.0
+image : essai-t3code:0.1.18 3GB
+essai-t3code 127.0.0.1:3773->3773/tcp
+essai-t3code-faux 3773/tcp
+durée : 12 s

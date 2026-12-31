@@ -36,6 +36,8 @@ CLASSE = "banc-annotation-manuel"
 
 
 def _boite(page, loc, n=None, masque=False):
+    if isinstance(loc, tuple):      # icône sans nom accessible : zone (x, y, largeur, hauteur) donnée par le scénario
+        return {"x": loc[0], "y": loc[1], "w": loc[2], "h": loc[3], "n": n, "masque": masque}
     loc.wait_for(state="visible", timeout=15000)
     loc.scroll_into_view_if_needed(timeout=5000)
     b = loc.bounding_box()

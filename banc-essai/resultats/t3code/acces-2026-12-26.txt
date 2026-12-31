@@ -1,0 +1,8 @@
+OK  page d'accueil sans droit (coquille vide de l'interface)       200  ''
+OK  liste des projets et fils sans droit                           401  '{"_tag":"EnvironmentAuthInvalidError","code":"auth_invalid","reason":"missing_credential","traceId":"1b7ebd469'
+OK  MCP sans droit                                                 401  '{"error":"invalid_mcp_credential","message":"A valid T3 Code MCP credential is required."}'
+OK  jeton inventé                                                  401  '{"_tag":"EnvironmentAuthInvalidError","code":"auth_invalid","reason":"invalid_credential","traceId":"3014be1bb'
+OK  lecture avec un jeton limité à la lecture                      200  'contenu reçu'
+OK  ordre envoyé avec ce même jeton de lecture                     403  '{"_tag":"EnvironmentScopeRequiredError","code":"insufficient_scope","requiredScope":"orchestration:operate","r'
+OK  MCP avec ce jeton (il faut une autorisation OAuth à part)      401  '{"error":"invalid_mcp_credential","message":"A valid T3 Code MCP credential is required."}'
+OK  lecture après révocation                                       401  '{"_tag":"EnvironmentAuthInvalidError","code":"auth_invalid","reason":"invalid_credential","credentialFailureRe'

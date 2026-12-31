@@ -1,0 +1,45 @@
+Code
+VB
+velo-boutique
+maintenant
+Clore
+Fil d'essai
+machine-essai WSL
+Clos
+0
+VB
+velo-boutique
+/
+Nouveau fil
+Que devons-nous construire dans
+velo-boutique
+ ?
+
+ou commencer sans projet
+
+
+
+
+Demandez ce que vous voulez. @ fichiers, $ skills, / commandes
+chat local
+Default
+Checkout actuel
+main
+Supervisé
+machine-essai WSL
+Checkout actuel
+Ouvrir dans l’éditeur
+Ajouter un script de projet
+main
+Modifications
+Locales
++1
+-1
+Afficher ou masquer la barre latérale
+Autorisations
+Demander avant les commandes et les modifications de fichiers.
+Approuver automatiquement les modifications, demander avant les autres actions.
+Les fournisseurs compatibles approuvent les actions courantes ; les autres demandent toujours.
+Autoriser les commandes et les modifications sans demander.
+Supervisé
+Demander avant les commandes et les modifications de fichiers.

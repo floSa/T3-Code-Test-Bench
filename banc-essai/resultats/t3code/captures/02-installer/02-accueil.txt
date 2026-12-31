@@ -1,0 +1,37 @@
+You're set. 1 agent ready.
+Set up all
+Agents
+Claude
+Claude API Key
+Ready
+Codex
+Not set up
+Set up
+Antigravity
+Not set up
+Set up
+Add more agents
+fx
+Turn on
+GitHub Copilot
+Turn on
+Grok Build
+Turn on
+Kiro
+Turn on
+Muse Code
+Turn on
+OpenCode
+Turn on
+Pi
+Turn on
+More agents in the ACP Registry
+Browse
+Projects
+Bring in your projects
+T3 Code can read your Claude Code and Codex session history to find the folders you worked in, and their git remotes.
+Find my projects
+Also show my usage stats from these agents, which can read their sign-in to check limits
+Start
+
+Telemetry is off on this computer. Locked by T3CODE_TELEMETRY_ENABLED. See the privacy policy.

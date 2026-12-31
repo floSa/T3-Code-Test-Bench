@@ -1,0 +1,9 @@
+Code
+Pair with this environment
+
+Enter a pairing token to start a session with this environment.
+
+Pairing token
+Continue
+Reload app
+This environment accepts one-time pairing tokens. Pairing links can open this page directly, or you can paste the token here.

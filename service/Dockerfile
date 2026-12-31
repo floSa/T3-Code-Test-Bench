@@ -8,6 +8,8 @@ RUN npm install -g --no-audit --no-fund --allow-scripts=@opencode/cli "@opencode
  && npm install -g --no-audit --no-fund --ignore-scripts "@earendil-works/pi-coding-agent@${PI_VERSION}"
 COPY t3-${T3_VERSION}-linux-x64.tar.gz /tmp/t3.tgz
 RUN mkdir -p /opt/t3 && tar -xzf /tmp/t3.tgz -C /opt/t3 --strip-components=1 && rm /tmp/t3.tgz && ln -s /opt/t3/t3 /usr/local/bin/t3
+# Claude Code sans compte : l'adresse et la clé du modèle local ne sont données qu'à lui (Pi les prendrait aussi, sinon)
+RUN printf '#!/bin/sh\n[ -n "$CLAUDE_LOCAL_URL" ] && export ANTHROPIC_BASE_URL="$CLAUDE_LOCAL_URL" ANTHROPIC_AUTH_TOKEN="$LLM_CENTRAL_KEY"\nexec /opt/claude/claude "$@"\n' > /usr/local/bin/claude && chmod +x /usr/local/bin/claude
 RUN mkdir -p /home/essai /projets && chown node:node /home/essai /projets
 ENV HOME=/home/essai
 USER node

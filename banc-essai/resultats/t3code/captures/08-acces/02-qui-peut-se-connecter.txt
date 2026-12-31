@@ -1,0 +1,106 @@
+Code
+VB
+velo-boutique
+Approbation
+Clore
+Tests demandés par un autre agent
+machine-essai WSL
+VB
+velo-boutique
+Approbation
+Clore
+Délègue à OpenCode l'écriture d'une fiche.
+Délègue à OpenCode l'écriture d'une fiche.
+Régénération du titre
+machine-essai WSL
+VB
+velo-boutique
+maintenant
+Clore
+Écris une note dans NOTES.md.
+machine-essai WSL
+VB
+velo-boutique
+1 min
+Clore
+Corrige l'erreur de panier.py, puis lance les test...
+machine-essai WSL
+Clos
+0
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Partage et accès
+Clients
+Utiliser dans une autre app (MCP)
+Déconnecter les autres clients
+Créer un lien
+
+Tous les appareils et navigateurs qui peuvent se connecter, et la dernière fois que chaque environnement les a vus.
+
+Client
+	
+machine-essai WSL
+
+Appareils
+
+captures
+Cet appareil
+	
+Maintenant
+Autres clients
+
+Agent en lecture seule
+Limité
+	Peut se connecter
+
+Agent supervisé
+	Peut se connecter
+machine-essai WSL
+Version
+
+0.1.18 · http://127.0.0.1:3773/
+
+À jour
+Accès réseau
+
+L’accès à distance est déjà configuré. Modifiez l’exposition réseau là où le serveur démarre.
+
+URL MCP
+
+Donnez cette URL à un agent exécuté sur cette machine : http://127.0.0.1:3773/mcp
+
+Copier
+Tunnel d’aperçu
+
+Permet à d’autres appareils d’ouvrir les serveurs locaux de cette machine : onglets de navigateur chargés sur l’appareil, Ouvrir sur cet appareil et redirection de ports. Désactivé : les onglets du navigateur sont diffusés depuis cette machine.
+
+Autorisations

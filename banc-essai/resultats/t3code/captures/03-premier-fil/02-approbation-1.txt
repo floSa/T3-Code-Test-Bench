@@ -1,0 +1,44 @@
+Code
+VB
+velo-boutique
+Approbation
+Clore
+Fil d'essai
+machine-essai WSL
+Clos
+0
+VB
+velo-boutique
+/
+Fil d'essai
+Approbation requise
+Vous
+
+Corrige l'erreur de panier.py, puis lance les tests.
+
+10:12
+
+Travaille depuis 1 s
+velo-boutique/panier.py
+velo-boutique/panier.py
+Approbation de modification de fichier
+panier.py
+Decline
+Approve
+
+
+
+
+Envoyez un message pour refuser et réorienter l’agent
+chat local
+default
+machine-essai WSL
+Checkout local
+Ouvrir dans l’éditeur
+Ajouter un script de projet
+main
+Modifications
+Locales
++0
+-0
+Afficher ou masquer la barre latérale

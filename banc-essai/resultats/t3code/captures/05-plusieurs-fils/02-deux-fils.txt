@@ -1,0 +1,55 @@
+Code
+VB
+velo-boutique
+Approbation
+Clore
+Écris une note dans NOTES.md.
+Écris une note dans NOTES.md.
+Régénération du titre
+machine-essai WSL
+VB
+velo-boutique
+maintenant
+Clore
+Corrige l'erreur de panier.py, puis lance les test...
+machine-essai WSL
+Clos
+0
+VB
+velo-boutique
+/
+Écris une note dans NOTES.md.
+Approbation requise
+Vous
+
+Écris une note dans NOTES.md.
+
+10:08
+
+Travaille depuis 2 s
+
+Could not rename the worktree branch, so it stays t3/d66a1b95. Text generation failed in generateBranchName: OpenCode returned invalid structured output.
+
+t3-d66a1b95-61375a9d27b94091/NOTES.md
+t3-d66a1b95-61375a9d27b94091/NOTES.md
+Approbation de modification de fichier
+NOTES.md
+Decline
+Approve
+
+
+
+
+Envoyez un message pour refuser et réorienter l’agent
+chat local
+default
+machine-essai WSL
+t3-d66a1b95-61375a9d27b94091
+Ouvrir dans l’éditeur
+Ajouter un script de projet
+t3/d66a1b95
+Modifications
+vs main
++0
+-0
+Afficher ou masquer la barre latérale

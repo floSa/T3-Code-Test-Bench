@@ -1,0 +1,138 @@
+Code
+Pas encore de projet
+Ajouter un projet
+Afficher ou masquer la barre latérale
+/
+Préférences
+Général
+Apparence
+Discussion
+Diffs et pull requests
+Raccourcis clavier
+Voix
+SnapShots
+Agents
+Fournisseurs
+Outils
+Conversations
+Navigateur
+Appareils
+Tâches planifiées
+Code
+Projets
+Versions et tickets
+Worktrees
+Connexions
+Environnements
+Partage et accès
+Plus
+Maintenance
+Labs
+À propos
+Archives
+Paramètres
+/
+Conversations
+
+Paramètres appliqués à
+Tous les projets
+sur
+Tous les environnements
+
+Nouveaux projets
+Dossier de départ d’Ajouter un projet
+
+Laissez vide pour utiliser « ~/ » à l’ouverture du navigateur Ajouter un projet.
+
+Cloner dans des dossiers par hôte
+
+Les clones vont dans github.com/owner/repo sous le dossier ci-dessus, comme ghq.
+
+Nouveaux fils
+Modèle
+
+Modèle par défaut des nouveaux fils, sélectionné automatiquement. Les projets peuvent le remplacer.
+
+Opus 5.6
+Medium
+Modèle de secours
+
+Utilisé pour les nouveaux fils quand le fournisseur du modèle par défaut a épuisé son utilisation.
+
+Aucun
+Autorisations
+
+Autorisations par défaut des nouveaux fils. Les projets peuvent les remplacer.
+
+Supervisé
+Espace de travail
+
+Où démarrent les nouveaux fils. Les projets et leur t3.json peuvent le remplacer.
+
+Checkout actuel
+Report
+Options de report
+
+Choix proposés dans chaque menu de report, du plus proche au plus lointain. Un jour de semaine désigne le prochain après aujourd’hui.
+
+Dans
+heure
+Dans 1 heure11:12
+Dans
+heures
+Dans 3 heures13:12
+Aujourd’hui
+à
+Ce soir18:00
+Demain
+à
+Demain9:00
+Lundi
+à
+La semaine prochainelun. 9:00
+
+Menu actuel : Dans 1 heure · Dans 3 heures · Ce soir · Demain · La semaine prochaine · Indéfiniment
+
+Ajouter une option
+Limites d’utilisation
+Reprendre après les limites d’utilisation
+
+Reprend automatiquement les fils quand leurs limites d’utilisation sont réinitialisées. Vous pouvez annuler la reprise automatique dans chaque fil.
+
+Reporter jusqu’à la réinitialisation des limites
+
+Reporte les fils jusqu’à la réinitialisation de leurs limites d’utilisation. Activez la reprise automatique pour que l’agent continue après la réinitialisation.
+
+Clôture automatique
+Clore automatiquement les fils fusionnés
+
+Clôt un fil quand sa pull request est fusionnée. Les pull requests fermées sont toujours closes automatiquement.
+
+Clore automatiquement les fils inactifs
+
+Les fils de la barre latérale sans activité pendant cette durée sont clos automatiquement.
+
+Jours d’inactivité avant la clôture automatique
+
+Toute nouvelle activité rouvre automatiquement un fil clos.
+
+Garder les fils avec une PR
+
+L’inactivité ne clôt pas les fils qui ont une pull request. La fusion et la fermeture le font toujours.
+
+Génération de texte
+Modèle de génération de texte
+
+Pour les titres des fils et les autres textes générés. La gestion de versions a son propre paramètre. Les générateurs de texte des Fournisseurs apparaissent aussi ici.
+
+gpt-6-luna
+Indisponible
+low
+Suggérer le prochain prompt
+
+Affiche un prochain message suggéré dans la zone de saisie vide après un tour, pour les fournisseurs qui le prennent en charge. Tab l’utilise sur le web et le bureau, Espace sur mobile. Chaque suggestion est une requête en cache supplémentaire sur votre forfait. Les fils ouverts peuvent nécessiter un redémarrage pour appliquer un changement.
+
+Avancé
+chat local
+, OpenCode
+Modèle local

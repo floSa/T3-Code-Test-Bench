@@ -1,0 +1,77 @@
+Code
+VB
+velo-boutique
+Approbation
+Clore
+Délègue à OpenCode l'écriture d'une fiche.
+Délègue à OpenCode l'écriture d'une fiche.
+Régénération du titre
+machine-essai WSL
+1
+VB
+velo-boutique
+maintenant
+Clore
+Écris une note dans NOTES.md.
+machine-essai WSL
+VB
+velo-boutique
+maintenant
+Clore
+Corrige l'erreur de panier.py, puis lance les test...
+machine-essai WSL
+Clos
+0
+VB
+velo-boutique
+/
+Délègue à OpenCode l'écriture d'une fiche.
+Terminé
+Vous
+
+Délègue à OpenCode l'écriture d'une fiche.
+
+10:09
+
+A travaillé pendant 4 s · 1 agent actif
+10:09
+Note du projet
+Approbation requise
+3 s
+T3 Code
+
+Terminé. Dernier résultat reçu : l,"hasPendingQuestion":false,"pendingApproval":null,"waitTimedOut":false,"next":"Completion wakes this thread. Do not wait on it or poll it. Continue other work, and end your turn when none is left."} (faux modèle)
+
+10:09
+
+Le sous-agent attend une approbation Note du projet
+Ouvrir l’approbation
+En attente · Note du projet
+4,3 s
+Détails
+Arrêter
+
+Approbation requise par Note du projet
+
+NOTES.md
+Decline
+Approve
+
+
+
+
+Demandez ce que vous voulez. @ fichiers, $ skills, / commandes
+chat local
+machine-essai WSL
+Checkout local
+Ouvrir dans l’éditeur
+Ajouter un script de projet
+main
+Modifications
+Locales
++1
+-1
+Lignée · 1 en cours
+Note du projet
+3 s
+Afficher ou masquer la barre latérale

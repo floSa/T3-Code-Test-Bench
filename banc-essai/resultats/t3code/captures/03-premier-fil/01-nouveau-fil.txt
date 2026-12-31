@@ -1,0 +1,28 @@
+Code
+VB
+velo-boutique
+/
+Nouveau fil
+Que devons-nous construire dans
+velo-boutique
+ ?
+
+ou commencer sans projet
+
+Corrige l'erreur de panier.py, puis lance les tests.
+
+chat local
+Default
+Checkout actuel
+main
+Supervisé
+machine-essai WSL
+Checkout actuel
+Ouvrir dans l’éditeur
+Ajouter un script de projet
+main
+Modifications
+Locales
++0
+-0
+Afficher ou masquer la barre latérale
